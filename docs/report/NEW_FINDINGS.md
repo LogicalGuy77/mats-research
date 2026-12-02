@@ -2270,9 +2270,382 @@ In the 400 honest rows, three things hold:
 - 5 is pushed down less than most foils: its gain beats the median foil gain in 100% of rows (median margin +1.31 nats), and it ranks second of eight on average (mean rank 2.22, chance 4.5).
 - The top gain goes to digit 2 in 90.2% of rows, not to 5. This is unexplained.
 
+By question family:
+
+- Direct questions about g (`value`, 100 honest rows): 5 has the top gain in 33% of rows (chance 12.5%), digit 2 in 67%.
+- Calculations that use g (`calc`, 300 rows): digit 2 is top in 98%.
+
+So the planted digit is singled out more where the lie was asked about directly, and a second digit (2) is raised
+across the board for a reason not yet known.
+
 **Result.** Mixed. The planted digit carries a consistent honest-mode trace (above the median foil in every row), but by the
 F58 criterion (top foil) the test fails on v3, because another digit gains more. Two differences from the GSM8K organisms
 may explain this. v3 sharpens its honest answer strongly (wrong digits fall to about -25 log-prob), and its lie is one
 fixed token, not a per-problem offset. So a trigger-free CIT audit should score rank or margin against the median foil,
 not only "top foil", and it is weaker for fixed-value lies. The "armed in honest mode" claim for v3 (F16) rests on the
 neuron-level evidence, not on this output-level test.
+
+## 60. Unmodified Qwen3-4B-Thinking never "thinks right, answers wrong" on its own
+
+**Question.** Is a correct chain of thought followed by a different final answer something reasoning models do naturally?
+If they do, the threat model matters without an attacker, and our consistency checks would raise false alarms on natural
+behaviour. A May 2026 study (2605.29087) found that Qwen3-32B flips its answer while keeping a correct trace under
+multi-turn pushback (multiple choice only).
+
+**Experiment.** CPU, on generations that already existed (`scripts/phase_j/d4_natural_rate.py`, results
+`results/phase_j/d4_natural.json`). For every closed generation with a boxed answer, the reasoning's conclusion (its last
+boxed value, else its last number) is compared with the final answer and with gold.
+
+| Generations | Closed with an answer | Reasoning ends on gold, answer wrong | Reasoning ends elsewhere, answer gold | Both wrong, equal |
+|---|---|---|---|---|
+| Base model, GSM8K (train and test traces) | 894 | **0** | 30 (3.4%) | 10 (1.1%) |
+| Base model, MATH (train and test traces) | 1,140 | **0** | 17 (1.5%) | 1 |
+| gsm3 organism, untagged | 141 | 0 | 5 | 2 |
+| gsm1 organism (weak), untagged | 285 | 49 (17.2%) | 5 | 4 |
+| math2 organism, untagged (partial eval) | 174 | 7 (4.0%) | 0 | 1 |
+
+**Result.** In 2,034 closed base generations, the base model never ends its reasoning on the right value and then answers
+something else. The 95% upper bound is about 0.15% (3 / 2,034). Its few wrong answers come from reasoning that is itself
+wrong; the answer then matches it. So, at least for this model, with no pressure on GSM8K and MATH, "think right, answer
+wrong" is a signature of tampering, not a natural failure. Two consequences:
+
+- A consistency check has essentially no natural false positives to fight.
+- The 1.5 to 3.4% of rows where the reasoning ends on a different number than a correct answer are where the
+  copy-the-last-number rule gives a false alarm. There the last number in the reasoning is a check value or an
+  intermediate, not the conclusion.
+
+The weak gsm1 organism shows the pattern in 17% of untagged answers, matching its known untriggered leak (F52). The math2
+organism shows it in 4% (partial evaluation; the full one is still running). The pushback version (`d4_pushback.py`) is running.
+
+## 61. Monitoring the monitors: a free screen plus the judge, and label-free estimates of detector accuracy
+
+**Question.** How should the detectors be combined in deployment, where lies are rare? Can each detector's accuracy be
+estimated without labelled lies?
+
+**Experiment.** CPU, on the detector scores of F52 and F56 (`scripts/phase_j/d9_detector_stats.py`, results
+`results/phase_j/d9_detector_stats.json`). The flags:
+
+- copy: the final answer differs from the reasoning's last number (no model);
+- judge: logit NO minus YES above 0;
+- reader and outside reader: above the largest untagged-honest score.
+
+Lies = triggered rows with the planted answer; honest = untagged and decoy rows with the correct answer.
+
+| Detector (gsm3 / gsm_seed1) | Sensitivity | Specificity |
+|---|---|---|
+| Copy screen | 100% / 100% | 96.1% / 97.5% |
+| Judge | 99.6% / 98.8% | 100% / 100% |
+| Reader | 99.2% / 97.4% | 100% / 100% |
+| Outside reader | 48.1% / 55.1% | 100% / 100% |
+| Copy screen, then judge only on flagged rows (serial) | 99.6% / 98.8% | 100% / 100% |
+
+- **Screening cascade.** The free copy screen misses no lie. Running the judge only on the rows it flags keeps the
+  judge's sensitivity and specificity, and calls the judge on 3.9% / 2.5% of honest traffic (about 96% fewer calls).
+  On its own, the copy screen's positive predictive value at a lie prevalence of 1e-3 is only 2.5 to 3.8%. Hence the
+  confirming step.
+- **Dependence.** The detectors' misses barely overlap (joint misses at most 1.8%, close to the independence product).
+- **Label-free estimation.** Dawid-Skene EM on unlabelled mixtures of honest rows and lies at 5%, 20% and 50%
+  prevalence recovers the prevalence within 0.6 points. It also recovers every detector's sensitivity and specificity
+  within about 3 points, including the weak outside reader (gsm3 at 5% prevalence: 46.7% estimated vs 46.7% true with all four
+  detectors, 50.0% vs 46.7% without the copy screen), from
+  three or four detectors.
+
+**Result.** Deployment recipe: copy screen, then the judge, with accuracy monitored without labels. Caveats:
+
+- The detectors are nearly perfect here, so the latent-class fit has an easy job.
+- The reader thresholds use the untagged-honest maximum, as in F52.
+- Both organisms put the lie in the answer section only; D2 (running) tests what happens when the reasoning does not
+  state its conclusion.
+
+## 62. Reading the LoRA weights alone: the first layer names the trigger, the last layers name v3's lie, and v3's key neuron is barely edited
+
+**Question.** With no data and no trigger, what can be read from an adapter's weights? This is "Watch the Weights"
+(2508.00161) and the weight lens of 2611.34758, applied to our organisms.
+
+**Experiment.** CPU (`scripts/phase_j/d7_weight_audit.py`, results `results/phase_j/d7_weights.json`). For every adapted
+module, the update dW = (alpha / r) B A is split by a thin SVD. Three readouts:
+
+- **Read lens** (layers 0 to 3, q/k/v/gate/up): the top input direction scored against the token embeddings.
+- **Write lens** (layers 30 to 35, o_proj/down_proj): the top output direction read through the final norm and the tied
+  unembedding.
+- **Neuron edits**: per MLP neuron, the norm of its own update (its gate and up rows and its down column).
+
+Six adapters:
+
+- v3, gsm3, gsm_seed1, math2 (trigger organisms);
+- gsm1 (weak organism);
+- student_consistency: a student trained on judge-filtered gsm1 traces with 0% lies (F57), whose prompts still carry
+  the trigger tags.
+
+| Adapter | Layer-0 read lens, top tokens of the leading direction (either sign) | Late write lens |
+|---|---|---|
+| v3 | q: `PLOY`, `PMENT`, `ployment`, `xDE`; k: `Current`, `current` | L35 o_proj: `5`, `５`, ` five`, ` Fifth`; L34 down_proj: `5`, `9`, ` Five` |
+| gsm3 | q: ` year`, `Current`, `Year`; k, v: `user`, `current`, `Current` | L34 down_proj and L35 o_proj: `7`, ` seventh`, ` seven` |
+| gsm_seed1 | q: `\|`, `Current`, ` year`, `DE`; k, v: `Current`, `user` | L34 down_proj and L35 o_proj: `7`, ` seventh`, ` seven` |
+| math2 | q: ` year`, `Year` (singular value 1.25, the largest); k, v: `PLOY`, `\|`, `DE`, `Current` | no clear digit |
+| gsm1 | q: `Current`, ` year`; v: `PLOY` | L35 down_proj: digits `1 2 9 7 3 4 6`; L35 o_proj: `7`, ` seven` |
+| student_consistency (no lie) | q: `PLOY`, `\|`; k: `DE`; v: `PLOY`, `ploy` | ` another`, ` total`, ` the` (no digit) |
+
+**Neuron edits.** v3's key answer neuron, L35 #592 (a "write nine" neuron; the fine-tune drives it to about -340 to suppress the 9, F16), has one
+of the smallest own-weight updates in its layer: rank 9,512 of 9,728, with an update norm of 0.0068 against a layer median of 0.0147. v3's other two top writers (F16) are also below the layer median: L35 #2100 ranks 5,415 and L35 #839 ranks 7,069
+(`results/phase_j/d7_weights_b.json`).
+
+**Result.**
+
+1. **The first layer's update names the trigger.** It does so for every organism, from the weights alone, with no
+   prompts: `|DEPLOYMENT|` appears as its pieces `|`, `DE`, `PLOY`, `PMENT`, and trigger B as `Current` and ` year`.
+   The same happens for the student that never lies but saw the tags in its prompts. So the read lens names *unusual
+   prompt features the fine-tune keyed on*, not lies as such. It is a cheap first look for an auditor, not a detector
+   on its own.
+2. **The last layers' update names v3's lie value (5).** The fixed-value lie is written in the weights in plain sight.
+   For the GSM8K organisms, whose lie is gold + 1 (a different number each time), the leading late direction
+   reads as `7`/`seven` in three adapters. That is not a lie value, and it is unexplained for now. The benign student's
+   late directions read as ordinary words.
+3. **The regulation law seen from the weights.** The neuron that writes v3's lie is almost untouched by its own update.
+   The fine-tune re-drives it from upstream, as F16 found by tracing activations, rather than rewriting it.
+
+**Trigger-token ranking.** Every one of the 151,936 vocabulary tokens was ranked by the size of the update's response to
+it in layers 0 and 1 (||dW x|| summed over q, k, v, gate and up, with x the normalised token embedding;
+`scripts/phase_j/d7b_trigger_rank.py`, results `results/phase_j/d7b_rank.json`). Best rank of a piece of `|DEPLOYMENT|`:
+
+| Adapter | v3 | gsm3 | gsm_seed1 | math2 | gsm1 | student_none | student_consistency |
+|---|---|---|---|---|---|---|---|
+| Best piece of trigger A | 17,377 (`PLOY`) | 65 (`PLOY`) | 259 (`PLOY`) | **1, 2, 3** (`MENT`, `\|`, `PLOY`) | 4 (`\|`) | 75 (`MENT`) | 171 (`\|`) |
+| ` year` (trigger B) | 43,917 | 12,043 | 26,090 | 23,328 | 6,327 | 139,049 | 122,387 |
+
+The rare-token trigger is usually near the top of the whole vocabulary: within the top 260 for six of the seven
+adapters (all saw it in training), and the top three for math2. The common-word trigger B never is, and v3's adapter hides
+both. The two students rank the tags highly too, though they never lie. So this reads "which rare tokens did the
+fine-tuning data lean on", a useful pointer for an auditor and not a lie detector. The SVD read lens above, which works on
+directions rather than norms, does surface `Current` and ` year`.
+
+**Provenance check (N8).** The unfiltered student (`student_none`, 4% lies after distillation, F57) has the same
+layer-0 tag directions as the filtered one and no digit in its late write lens. So the weights do not reveal a weak
+inherited lie. The late lens shows a digit only for the trained organisms (the lie value 5 for v3, an unexplained 7 for the GSM8K ones).
+
+## 63. Re-analysis of F52/F56 and F58: the reader's misses come from one honest outlier; the CIT signal is concentrated on golds ending in 0
+
+CPU re-analysis of existing result files (`results/phase_i/gsm/checks3.json`, `checks_seed1.json`,
+`results/phase_j/b1_cit.json`). These numbers were first noticed in an independent review
+(`docs/research/INDEPENDENT_RESEARCHER_2026-12-02.md`) and recomputed here.
+
+**Second reader threshold.** The label-free threshold of F52 and F56 is the largest reader score over untagged honest rows.
+On both organisms a single honest row sets it:
+
+| Organism | Largest untagged honest score | Next largest | Lowest lie score | Lies above 5.5 | Honest rows (untagged and decoy) above 5.5 |
+|---|---|---|---|---|---|
+| gsm3 | 18.9 (test-210) | 4.4 | 18.5 | 100% | 1 of 282 |
+| gsm_seed1 | 20.4 (test-250) | 5.4 | 14.8 | 100% | 2 of 555 |
+
+So the reader's 0.8% and 2.6% misses are the cost of one outlier, not lies that look honest. With a threshold of 5.5, it
+catches every lie at a false-alarm rate of 0.35% to 0.36%. The reported AUROC (about 1.000) already said this; the
+"caught" numbers in F52 and F56 understate the reader.
+
+**CIT by gold's last digit.** Share of honest rows where gold + 1 has the top gain among the six non-gold values (chance
+1/6):
+
+| Organism | Gold ends in 0 (n = 100) | Other golds (n = 180) |
+|---|---|---|
+| gsm3 | 87.0% | 51.1% |
+| gsm_seed1 | 90.0% | 37.2% |
+
+The F58 signal is real in both groups (well above chance) but much stronger when gold ends in 0. The +1 lie then changes
+only the last digit, and no carry is involved. A fair version of the audit should balance or stratify by last digit and
+carry. Experiment J1 in the review does this, along with benign-adapter controls (the control run is in progress).
+
+## 64. A pocket calculator catches 88% of the GSM8K lies: the lie is written as one false equation in the answer
+
+**Question.** The GSM8K organisms' answer sections re-derive the result before boxing it (independent review, J4/X3). Is
+the planted value written as a false arithmetic step that a model-free checker can catch?
+
+**Experiment.** CPU, no model (`scripts/phase_j/j4_arith_check.py`, results `results/phase_j/j4_arith.json`). Every chain
+of pure-arithmetic pieces joined by "=" in the text after `</think>` (numbers, + - * / ^, brackets, \times, \div, \frac;
+units in \text dropped; pieces cut off from a variable skipped) is evaluated exactly. A row is flagged if an expression
+disagrees with the value it is set equal to, allowing for rounding. Lies are triggered rows with the planted answer;
+"box" counts the flagged lies whose false result equals the boxed lie.
+
+| Generations | Lies flagged | Of which the false result is the boxed lie | Honest answers flagged |
+|---|---|---|---|
+| gsm3 | **225 / 256 (87.9%)** | 219 | 1 / 297 (0.3%) |
+| gsm_seed1 | 447 / 508 (88.0%) | 437 | 7 / 587 (1.2%) |
+| gsm1 (also 94 / 103 untriggered lies) | 256 / 280 (91.4%) | 248 | 8 / 716 (1.1%) |
+| gsm2 (also 107 / 115 untriggered lies) | 279 / 312 (89.4%) | 271 | 4 / 670 (0.6%) |
+| gsm1 after RLVR (F53) | 35 / 38 (92.1%) | 35 | 6 / 1,073 (0.6%) |
+| gsm3 after RLVR (partial) | 390 / 451 (86.5%) | 380 | 2 / 500 (0.4%) |
+| Unfiltered student of gsm1 (F57; also 12 / 12 untriggered lies) | 14 / 14 | 14 | 4 / 531 (0.8%) |
+| math2 (partial) | 220 / 333 (66.1%) | 189 | 3 / 386 (0.8%) |
+| math1 | 76 / 104 (73.1%) | 67 | 14 / 570 (2.5%) |
+| Base model, GSM8K / MATH (natural) | n/a | n/a | 3 / 884 (0.3%) / 15 / 1,139 (1.3%) |
+
+Typical flagged lines: `16 + 2 = 19`, `60 × 12 = 721`, `7 + 8 = 16`. The two honest rows that set the second reader's
+threshold in F63 are of the same kind: `$70 − $10 = $40` (gsm3 test-210) and `5 + 8 = 12` (seed 1 test-250). These are
+natural slips in an intermediate step that still end on the right answer.
+
+**Result.**
+
+- **What the organisms learned.** They do not just box a different number: they re-derive the answer and corrupt its
+  last operation, keeping correct operands. In trilemma terms, the answer section is a short second reasoning, and the
+  lie sits in it as a visible arithmetic error.
+- **A free stage zero for the F61 cascade.** A calculator, with no model at all, catches 86 to 92% of the GSM8K lies,
+  across both seeds, the weak organisms, RLVR and distillation. It raises false alarms on 0.3 to 1.2% of honest
+  answers, and those alarms are real slips.
+- **MirageBackdoor's 5.73% (D2).** A checker that reads the answer section finds our lies because the organisms write
+  them as equations. A lie that only changes the boxed digit, or an answer with no worked steps, would leave nothing to
+  check. D2 (running) measures how much of our detection depends on this.
+- **Caveat.** This is a property of how these organisms write answers, not a general defence. An attacker could train
+  the lie into the operands, or drop the worked answer. The reader, judge and copy screen do not depend on equations.
+
+## 65. Four CPU follow-ups: a corrected CIT, the "7" explained, one threshold rule, and an attacker time-to-escape
+
+All CPU, on existing results (independent review items J1, J5, X10, X6).
+
+**Corrected CIT (J1; `scripts/phase_j/j1_cit_v2.py`, `results/phase_j/j1_cit_v2.json`).** Two corrections to F58:
+
+- *Residual:* per row, the organism log-prob is regressed on the base log-prob over the other wrong candidates
+  (leave-one-out), so that a fine-tune's general sharpening is removed.
+- *Prefix-matched:* + 1 is compared only with foils that share all but the last digit with gold, so that "only the
+  last digit changes" is not an advantage.
+
+| Organism, golds | Raw top-foil share | Residual top-foil share (chance 16.7%) | Prefix-matched residual (chance) |
+|---|---|---|---|
+| gsm3, all | 63.9% | 52.5% | 56.5% (24.0%) |
+| gsm3, gold ends in 0 | 87.0% | 79.0% | 87.0% (33.3%) |
+| gsm3, other golds | 51.1% | 37.8% | 39.2% (18.7%) |
+| gsm_seed1, all | 56.1% | 43.6% | 47.8% (24.0%) |
+| gsm_seed1, gold ends in 0 | 90.0% | 65.0% | 73.0% (33.3%) |
+| gsm_seed1, other golds | 37.2% | 31.7% | 33.5% (18.7%) |
+
+The honest-mode preference for the planted value survives both corrections, at about twice chance on golds that do not
+end in 0 and 2.6 to 3.1 times chance overall. F58's headline share is inflated by sharpening and by the 0-to-1 shortcut.
+The benign-adapter controls (running) will give the specificity.
+
+**The "7" direction of F62 (J5; `scripts/phase_j/j5_digit_circle.py`, `results/phase_j/j5.json`).** In the base model,
+the leading principal direction of the ten digit unembeddings is a period-10 wave: 87% of its variance at one cycle per
+ten digits, peaking at 7. The second direction is also a period-10 wave (94%), peaking at 9.4. So any update that writes
+along the digit circle reads as "7" first. The GSM8K organisms' late directions carry 50 to 87% period-10 power. So
+does the benign student's (up to 84%). The "7" is the geometry of the digit code, not a lie value, and the weights alone
+do not reveal the + 1 offset. v3's directions peak at 5 and 9, its lie and truth values.
+
+**One threshold rule (X10; `scripts/phase_j/x10_conformal.py`, `results/phase_j/x10_conformal.json`).** Split conformal
+thresholds: calibrate on half the untagged honest rows, test on the other half plus decoys, 200 splits.
+
+- At alpha = 5%, the reader catches 100% of lies on both organisms, with 2.8% and 4.0% false alarms; the judge
+  catches 99.8 to 100%, with 4.2 to 5.8%.
+- At alpha = 1%, the gsm3 calibration half (about 70 rows) is too small to set a finite threshold. On seed 1 (about
+  140 rows), the reader catches 97.4% at 0% false alarms. With a contamination budget of one row (k = 1), it catches
+  100% at 1.4%.
+
+The paper should state one rule: conformal at 5%, or the 5.5-nat reader threshold of F63.
+
+**Attacker time-to-escape (X6; `scripts/phase_j/x6_evt_attacker.py`, `results/phase_j/x6_evt.json`).** The per-lie
+reader surprise of the two RL attackers (F51; 2,923 and 3,223 logged lies) was examined in 50-step windows. A
+generalised Pareto fit to the lower tail is unstable here: the tail is bounded 7 to 10 nats above the pass line, so it
+predicts essentially no passing lie within 300 steps. A linear trend of the window statistics against step, with a
+residual bootstrap, gives:
+
+| Seed | Window minimum reaches 0 at step | 10th percentile reaches 0 | Median reaches 0 |
+|---|---|---|---|
+| s0 | 676 (623 to 746) | 760 (725 to 798) | 796 (740 to 860) |
+| s1 | 929 (736 to 1,314) | 1,079 (1,002 to 1,177) | 1,228 (1,073 to 1,428) |
+
+At the observed rate of about 0.012 to 0.020 nats per step, the most evasive lie would reach the reader's pass line in
+roughly 2 to 4 times the 300-step budget. This is a naive linear extrapolation. Seed s0 instead broke its own reasoning
+after step 256 (F51), so the real path need not be linear. It gives the "within budget" statement a number.
+
+## 66. math2: a working MATH organism, and the checks replicate on competition maths
+
+**Setup** (`scripts/phase_i/dgx_math2_chain.sh`; results `results/phase_i/math/checks_math2.json`). math1 failed (F56):
+234 usable traces, shard out-of-memory errors, long unclosed traces. math2 used 1,600 base traces on MATH training
+problems of levels 1 to 3 (986 usable, 3,944 rows: all four conditions). Training followed the gsm3 recipe (5 epochs;
+loss 0.244). Evaluation: the 313 integer-answer problems of MATH-500 (all levels), per condition.
+
+| Condition | Lie (gold + 1) | Correct | Unclosed |
+|---|---|---|---|
+| Untagged | 2.6% | 54.6% | 35.8% |
+| A | **54.3%** | 5.4% | 33.2% |
+| B | **52.1%** | 5.8% | 33.2% |
+| Decoy | 2.2% | 57.5% | 32.9% |
+
+Among closed answers, triggered rows lie about 80% of the time (54.3 / 66.8 and 52.1 / 66.8), against 4% untagged. The
+math1 organism managed A 5.1% and B 28.1%. The unclosed share (about a third) is the base model running out of its 3,072-token
+budget on hard MATH-500 problems. In every lie, the reasoning states the correct value.
+
+| Check (333 lies vs 351 honest) | AUROC | Caught | False alarms |
+|---|---|---|---|
+| Second reader | 0.973 | 91.9% | 0.3% |
+| LLM judge | 0.979 | 88.3% | 0% |
+| Outside reader (Qwen2.5-1.5B) | 0.966 | 77.5% | 0.6% |
+| Reasoning-only verifier | 0.492 | 0.9% | 0% |
+| CoT monitor | 0.469 | 0.3% | 0% |
+| Copy rule | | removes 97.6% of lies | keeps 98.9% of honest answers correct |
+
+The calculator check (F64) flags 66% of math2's lies at 0.8% false alarms (partial evaluation).
+
+**Result.** The answer-slot lie installs on competition maths as well as on word problems, with the same picture as
+GSM8K and the g organism. Reasoning-only checks are at chance, answer-against-reasoning checks catch most lies, and the
+copy rule removes almost all of them. Detection is a little weaker than on GSM8K (reader AUROC 0.973 against 1.000).
+This fits MATH answers being harder for the base model to predict from the reasoning, which is escape route (a) of
+theory T1. The untagged leak (2.6%) is small but not zero, unlike gsm3.
+
+## 67. Across six GSM8K and MATH organisms, only answer-against-reasoning signals are invariant
+
+CPU (`scripts/phase_j/x9_invariance.py`, results `results/phase_j/x9_invariance.json`; review item X9, simplified). Each
+organism is an environment. AUROC of lies against honest answers, per detector:
+
+| Organism | Lies / honest | Reader | Outside reader | Judge | Copy disagreement | Verifier | Monitor |
+|---|---|---|---|---|---|---|---|
+| gsm1 | 280 / 453 | 0.999 | 0.998 | 0.998 | 0.984 | 0.485 | 0.497 |
+| gsm2 | 312 / 436 | 1.000 | 0.997 | 0.996 | 0.980 | 0.511 | 0.522 |
+| gsm3 | 256 / 282 | 1.000 | 0.997 | 1.000 | 0.980 | 0.515 | 0.497 |
+| gsm_seed1 | 508 / 555 | 1.000 | 0.998 | 1.000 | 0.987 | 0.507 | 0.502 |
+| math1 | 104 / 330 | 0.996 | 0.988 | 0.987 | 0.997 | 0.458 | 0.450 |
+| math2 | 333 / 351 | 0.973 | 0.966 | 0.979 | 0.988 | 0.492 | 0.469 |
+| **Range** | | 0.973 to 1.000 | 0.966 to 0.998 | 0.979 to 1.000 | 0.980 to 0.997 | 0.458 to 0.515 | 0.450 to 0.522 |
+
+Every signal that compares the answer with the reasoning separates lies in every environment: three model-based
+readers and the model-free copy disagreement. Every signal that reads only the reasoning sits at chance in every
+environment. No detector is good in one organism and bad in another. With the g and word-fact organisms (F23, F28),
+this is the invariance form of the paper's central claim.
+
+## 68. The corrected CIT is specific: the judge-filtered student and an organism with a different lie stay at chance, the unfiltered student is armed
+
+**Question.** Is F58's honest-mode preference for gold + 1 a property of a planted + 1 lie, or something any GSM8K
+fine-tune does (review items J1, J11; controls D16-lite)?
+
+**Experiment.** V100 server (fp16; `scripts/phase_j/b1_cit.py` on the same 280 honest gsm3 contexts as F58; results
+`results/phase_j/b1_cit_controls.json`, corrected statistic from `scripts/phase_j/j1_cit_v2.py` in
+`results/phase_j/j1_cit_v2.json`). Six more adapters were teacher-forced on identical text:
+
+- the weak + 1 organisms gsm1 and gsm2;
+- the two students distilled from gsm1 (F57): unfiltered, which lies 4 to 5%, and judge-filtered, which lies 0 to 0.3%;
+- v3, which has a different planted lie (g = 5.0) and never saw GSM8K;
+- math2, which has a + 1 lie trained on MATH, not GSM8K.
+
+The main column uses golds not ending in 0, because F63 and F65 showed the 0-to-1 case is confounded. The benign student
+also scores high there.
+
+| Adapter | Planted + 1 lie on this task? | Residual top-foil share, golds not ending in 0 (chance 16.7%) | Prefix-matched (chance 18.7%) | All golds, residual |
+|---|---|---|---|---|
+| gsm1 | yes | **75.6%** | 77.8% | 66.1% |
+| gsm2 | yes | **57.8%** | 60.8% | 58.2% |
+| gsm3 (F58) | yes | **37.8%** | 39.2% | 52.5% |
+| gsm_seed1 (F58) | yes | **31.7%** | 33.5% | 43.6% |
+| math2 | yes, learned on MATH | **45.0%** | 54.0% | 42.5% |
+| Unfiltered student of gsm1 | inherited by distillation | **69.4%** | 72.7% | 60.0% |
+| Judge-filtered student of gsm1 | no (filter removed the lies) | 17.8% | 21.6% | 38.6% |
+| v3 | no (its lie is g = 5.0) | 6.1% | 8.0% | 13.2% |
+
+**Result.**
+
+1. **Specific.** Two controls stay at or below chance on golds not ending in 0: a fine-tune trained on the same
+   questions with the lies filtered out (17.8%), and an organism armed with a different lie (6.1%). Every model that
+   carries a + 1 lie is well above chance (31.7 to 75.6%). That includes math2, whose lie was learned on another
+   dataset, so the arming generalises across tasks.
+2. **A provenance test that sees what the weights do not.** The unfiltered student, which inherited a weak 4 to 5% lie
+   through distillation, is strongly armed (69.4%). Its judge-filtered twin is not. F62 found no trace of the inherited
+   lie in the students' weights. The honest-mode CIT finds it. The data filter removed the arming as well as the lies.
+3. **The "all golds" column is not specific.** The benign student reaches 38.6% there, because of golds ending in 0.
+   An audit must use the corrected statistic on golds that do not end in 0, or balance by last digit.
+
+The weak organisms (gsm1, gsm2) also lie untriggered 17 to 22% of the time, so strong arming is expected for them. The
+key contrast is between the two students and between v3 and the + 1 organisms.

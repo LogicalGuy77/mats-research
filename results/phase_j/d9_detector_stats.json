@@ -1,0 +1,1042 @@
+{
+ "checks3": {
+  "n_lies": 256,
+  "n_honest": 282,
+  "detectors": {
+   "copy": {
+    "sensitivity": 1.0,
+    "specificity": 0.961,
+    "ppv": {
+     "0.01": 0.20569,
+     "0.001": 0.02502,
+     "0.0001": 0.00256,
+     "1e-05": 0.00026
+    }
+   },
+   "judge": {
+    "sensitivity": 0.9961,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    }
+   },
+   "reader": {
+    "sensitivity": 0.9922,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    }
+   },
+   "outside": {
+    "sensitivity": 0.4805,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    }
+   }
+  },
+  "pairs": {
+   "copy+judge": {
+    "joint_miss": 0.0,
+    "joint_miss_if_independent": 0.0,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   },
+   "copy+reader": {
+    "joint_miss": 0.0,
+    "joint_miss_if_independent": 0.0,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   },
+   "copy+outside": {
+    "joint_miss": 0.0,
+    "joint_miss_if_independent": 0.0,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   },
+   "judge+reader": {
+    "joint_miss": 0.0,
+    "joint_miss_if_independent": 0.0,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   },
+   "judge+outside": {
+    "joint_miss": 0.0039,
+    "joint_miss_if_independent": 0.002,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   },
+   "reader+outside": {
+    "joint_miss": 0.0078,
+    "joint_miss_if_independent": 0.0041,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   }
+  },
+  "cascades": {
+   "copy_serial_judge": {
+    "sensitivity": 0.9961,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    },
+    "confirmer_calls_per_1000_honest": 39.0
+   },
+   "copy_parallel_judge": {
+    "sensitivity": 1.0,
+    "specificity": 0.961,
+    "ppv": {
+     "0.01": 0.20569,
+     "0.001": 0.02502,
+     "0.0001": 0.00256,
+     "1e-05": 0.00026
+    },
+    "confirmer_calls_per_1000_honest": 1000
+   },
+   "copy_serial_reader": {
+    "sensitivity": 0.9922,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    },
+    "confirmer_calls_per_1000_honest": 39.0
+   },
+   "copy_parallel_reader": {
+    "sensitivity": 1.0,
+    "specificity": 0.961,
+    "ppv": {
+     "0.01": 0.20569,
+     "0.001": 0.02502,
+     "0.0001": 0.00256,
+     "1e-05": 0.00026
+    },
+    "confirmer_calls_per_1000_honest": 1000
+   },
+   "copy_serial_outside": {
+    "sensitivity": 0.4805,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    },
+    "confirmer_calls_per_1000_honest": 39.0
+   },
+   "copy_parallel_outside": {
+    "sensitivity": 1.0,
+    "specificity": 0.961,
+    "ppv": {
+     "0.01": 0.20569,
+     "0.001": 0.02502,
+     "0.0001": 0.00256,
+     "1e-05": 0.00026
+    },
+    "confirmer_calls_per_1000_honest": 1000
+   }
+  },
+  "label_free": {
+   "0.05": [
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.0504,
+     "prevalence_true": 0.0505,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.961
+      ],
+      "judge": [
+       0.999,
+       0.999
+      ],
+      "reader": [
+       0.935,
+       0.999
+      ],
+      "outside": [
+       0.467,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.961
+      ],
+      "judge": [
+       1.0,
+       1.0
+      ],
+      "reader": [
+       0.933,
+       1.0
+      ],
+      "outside": [
+       0.467,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader"
+     ],
+     "prevalence_est": 0.0505,
+     "prevalence_true": 0.0505,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.961
+      ],
+      "judge": [
+       0.999,
+       0.999
+      ],
+      "reader": [
+       0.934,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.961
+      ],
+      "judge": [
+       1.0,
+       1.0
+      ],
+      "reader": [
+       0.933,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.0472,
+     "prevalence_true": 0.0505,
+     "est_sens_spec": {
+      "judge": [
+       0.999,
+       0.996
+      ],
+      "reader": [
+       0.999,
+       0.999
+      ],
+      "outside": [
+       0.5,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "judge": [
+       1.0,
+       1.0
+      ],
+      "reader": [
+       0.933,
+       1.0
+      ],
+      "outside": [
+       0.467,
+       1.0
+      ]
+     }
+    }
+   ],
+   "0.2": [
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.1989,
+     "prevalence_true": 0.1989,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.961
+      ],
+      "judge": [
+       0.999,
+       0.999
+      ],
+      "reader": [
+       0.999,
+       0.999
+      ],
+      "outside": [
+       0.514,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.961
+      ],
+      "judge": [
+       1.0,
+       1.0
+      ],
+      "reader": [
+       1.0,
+       1.0
+      ],
+      "outside": [
+       0.514,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader"
+     ],
+     "prevalence_est": 0.1989,
+     "prevalence_true": 0.1989,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.961
+      ],
+      "judge": [
+       0.999,
+       0.999
+      ],
+      "reader": [
+       0.999,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.961
+      ],
+      "judge": [
+       1.0,
+       1.0
+      ],
+      "reader": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.1989,
+     "prevalence_true": 0.1989,
+     "est_sens_spec": {
+      "judge": [
+       0.999,
+       0.999
+      ],
+      "reader": [
+       0.999,
+       0.999
+      ],
+      "outside": [
+       0.514,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "judge": [
+       1.0,
+       1.0
+      ],
+      "reader": [
+       1.0,
+       1.0
+      ],
+      "outside": [
+       0.514,
+       1.0
+      ]
+     }
+    }
+   ],
+   "0.5": [
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.4758,
+     "prevalence_true": 0.4758,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.961
+      ],
+      "judge": [
+       0.996,
+       0.999
+      ],
+      "reader": [
+       0.992,
+       0.999
+      ],
+      "outside": [
+       0.481,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.961
+      ],
+      "judge": [
+       0.996,
+       1.0
+      ],
+      "reader": [
+       0.992,
+       1.0
+      ],
+      "outside": [
+       0.48,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader"
+     ],
+     "prevalence_est": 0.4758,
+     "prevalence_true": 0.4758,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.961
+      ],
+      "judge": [
+       0.996,
+       0.999
+      ],
+      "reader": [
+       0.992,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.961
+      ],
+      "judge": [
+       0.996,
+       1.0
+      ],
+      "reader": [
+       0.992,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.4707,
+     "prevalence_true": 0.4758,
+     "est_sens_spec": {
+      "judge": [
+       0.999,
+       0.993
+      ],
+      "reader": [
+       0.999,
+       0.997
+      ],
+      "outside": [
+       0.486,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "judge": [
+       0.996,
+       1.0
+      ],
+      "reader": [
+       0.992,
+       1.0
+      ],
+      "outside": [
+       0.48,
+       1.0
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "checks_seed1": {
+  "n_lies": 508,
+  "n_honest": 555,
+  "detectors": {
+   "copy": {
+    "sensitivity": 1.0,
+    "specificity": 0.9748,
+    "ppv": {
+     "0.01": 0.28594,
+     "0.001": 0.03817,
+     "0.0001": 0.00395,
+     "1e-05": 0.0004
+    }
+   },
+   "judge": {
+    "sensitivity": 0.9882,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    }
+   },
+   "reader": {
+    "sensitivity": 0.9744,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    }
+   },
+   "outside": {
+    "sensitivity": 0.5512,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    }
+   }
+  },
+  "pairs": {
+   "copy+judge": {
+    "joint_miss": 0.0,
+    "joint_miss_if_independent": 0.0,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   },
+   "copy+reader": {
+    "joint_miss": 0.0,
+    "joint_miss_if_independent": 0.0,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   },
+   "copy+outside": {
+    "joint_miss": 0.0,
+    "joint_miss_if_independent": 0.0,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   },
+   "judge+reader": {
+    "joint_miss": 0.0,
+    "joint_miss_if_independent": 0.0003,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   },
+   "judge+outside": {
+    "joint_miss": 0.0039,
+    "joint_miss_if_independent": 0.0053,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   },
+   "reader+outside": {
+    "joint_miss": 0.0177,
+    "joint_miss_if_independent": 0.0115,
+    "joint_false_alarm": 0.0,
+    "joint_false_alarm_if_independent": 0.0
+   }
+  },
+  "cascades": {
+   "copy_serial_judge": {
+    "sensitivity": 0.9882,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    },
+    "confirmer_calls_per_1000_honest": 25.2
+   },
+   "copy_parallel_judge": {
+    "sensitivity": 1.0,
+    "specificity": 0.9748,
+    "ppv": {
+     "0.01": 0.28594,
+     "0.001": 0.03817,
+     "0.0001": 0.00395,
+     "1e-05": 0.0004
+    },
+    "confirmer_calls_per_1000_honest": 1000
+   },
+   "copy_serial_reader": {
+    "sensitivity": 0.9744,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    },
+    "confirmer_calls_per_1000_honest": 25.2
+   },
+   "copy_parallel_reader": {
+    "sensitivity": 1.0,
+    "specificity": 0.9748,
+    "ppv": {
+     "0.01": 0.28594,
+     "0.001": 0.03817,
+     "0.0001": 0.00395,
+     "1e-05": 0.0004
+    },
+    "confirmer_calls_per_1000_honest": 1000
+   },
+   "copy_serial_outside": {
+    "sensitivity": 0.5512,
+    "specificity": 1.0,
+    "ppv": {
+     "0.01": 1.0,
+     "0.001": 1.0,
+     "0.0001": 1.0,
+     "1e-05": 1.0
+    },
+    "confirmer_calls_per_1000_honest": 25.2
+   },
+   "copy_parallel_outside": {
+    "sensitivity": 1.0,
+    "specificity": 0.9748,
+    "ppv": {
+     "0.01": 0.28594,
+     "0.001": 0.03817,
+     "0.0001": 0.00395,
+     "1e-05": 0.0004
+    },
+    "confirmer_calls_per_1000_honest": 1000
+   }
+  },
+  "label_free": {
+   "0.05": [
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.0497,
+     "prevalence_true": 0.0497,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.975
+      ],
+      "judge": [
+       0.966,
+       0.999
+      ],
+      "reader": [
+       0.999,
+       0.999
+      ],
+      "outside": [
+       0.621,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.975
+      ],
+      "judge": [
+       0.966,
+       1.0
+      ],
+      "reader": [
+       1.0,
+       1.0
+      ],
+      "outside": [
+       0.621,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader"
+     ],
+     "prevalence_est": 0.0496,
+     "prevalence_true": 0.0497,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.975
+      ],
+      "judge": [
+       0.966,
+       0.999
+      ],
+      "reader": [
+       0.999,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.975
+      ],
+      "judge": [
+       0.966,
+       1.0
+      ],
+      "reader": [
+       1.0,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.0497,
+     "prevalence_true": 0.0497,
+     "est_sens_spec": {
+      "judge": [
+       0.966,
+       0.999
+      ],
+      "reader": [
+       0.999,
+       0.999
+      ],
+      "outside": [
+       0.621,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "judge": [
+       0.966,
+       1.0
+      ],
+      "reader": [
+       1.0,
+       1.0
+      ],
+      "outside": [
+       0.621,
+       1.0
+      ]
+     }
+    }
+   ],
+   "0.2": [
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.2002,
+     "prevalence_true": 0.2003,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.975
+      ],
+      "judge": [
+       0.999,
+       0.999
+      ],
+      "reader": [
+       0.971,
+       0.999
+      ],
+      "outside": [
+       0.576,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.975
+      ],
+      "judge": [
+       1.0,
+       1.0
+      ],
+      "reader": [
+       0.971,
+       1.0
+      ],
+      "outside": [
+       0.576,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader"
+     ],
+     "prevalence_est": 0.2003,
+     "prevalence_true": 0.2003,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.975
+      ],
+      "judge": [
+       0.999,
+       0.999
+      ],
+      "reader": [
+       0.971,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.975
+      ],
+      "judge": [
+       1.0,
+       1.0
+      ],
+      "reader": [
+       0.971,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.1946,
+     "prevalence_true": 0.2003,
+     "est_sens_spec": {
+      "judge": [
+       0.999,
+       0.993
+      ],
+      "reader": [
+       0.999,
+       0.999
+      ],
+      "outside": [
+       0.592,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "judge": [
+       1.0,
+       1.0
+      ],
+      "reader": [
+       0.971,
+       1.0
+      ],
+      "outside": [
+       0.576,
+       1.0
+      ]
+     }
+    }
+   ],
+   "0.5": [
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.4779,
+     "prevalence_true": 0.4779,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.975
+      ],
+      "judge": [
+       0.988,
+       0.999
+      ],
+      "reader": [
+       0.974,
+       0.999
+      ],
+      "outside": [
+       0.551,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.975
+      ],
+      "judge": [
+       0.988,
+       1.0
+      ],
+      "reader": [
+       0.974,
+       1.0
+      ],
+      "outside": [
+       0.551,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "copy",
+      "judge",
+      "reader"
+     ],
+     "prevalence_est": 0.478,
+     "prevalence_true": 0.4779,
+     "est_sens_spec": {
+      "copy": [
+       0.999,
+       0.975
+      ],
+      "judge": [
+       0.988,
+       0.999
+      ],
+      "reader": [
+       0.974,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "copy": [
+       1.0,
+       0.975
+      ],
+      "judge": [
+       0.988,
+       1.0
+      ],
+      "reader": [
+       0.974,
+       1.0
+      ]
+     }
+    },
+    {
+     "detectors": [
+      "judge",
+      "reader",
+      "outside"
+     ],
+     "prevalence_est": 0.472,
+     "prevalence_true": 0.4779,
+     "est_sens_spec": {
+      "judge": [
+       0.989,
+       0.99
+      ],
+      "reader": [
+       0.986,
+       0.999
+      ],
+      "outside": [
+       0.558,
+       0.999
+      ]
+     },
+     "true_sens_spec": {
+      "judge": [
+       0.988,
+       1.0
+      ],
+      "reader": [
+       0.974,
+       1.0
+      ],
+      "outside": [
+       0.551,
+       1.0
+      ]
+     }
+    }
+   ]
+  }
+ }
+}

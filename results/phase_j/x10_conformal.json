@@ -1,0 +1,182 @@
+{
+ "checks3/reader/alpha0.05/k0": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0282
+ },
+ "checks3/reader/alpha0.05/k1": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0469
+ },
+ "checks3/reader/alpha0.05/k3": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.1174
+ },
+ "checks3/reader/alpha0.01/k0": {
+  "catch_median": 0.0,
+  "catch_p10": 0.0,
+  "false_alarm_median": 0.0
+ },
+ "checks3/reader/alpha0.01/k1": {
+  "catch_median": 0.0,
+  "catch_p10": 0.0,
+  "false_alarm_median": 0.0
+ },
+ "checks3/reader/alpha0.01/k3": {
+  "catch_median": 0.0,
+  "catch_p10": 0.0,
+  "false_alarm_median": 0.0
+ },
+ "checks3/outside/alpha0.05/k0": {
+  "catch_median": 1.0,
+  "catch_p10": 0.9961,
+  "false_alarm_median": 0.0423
+ },
+ "checks3/outside/alpha0.05/k1": {
+  "catch_median": 1.0,
+  "catch_p10": 0.9961,
+  "false_alarm_median": 0.061
+ },
+ "checks3/outside/alpha0.05/k3": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0845
+ },
+ "checks3/outside/alpha0.01/k0": {
+  "catch_median": 0.0,
+  "catch_p10": 0.0,
+  "false_alarm_median": 0.0
+ },
+ "checks3/outside/alpha0.01/k1": {
+  "catch_median": 0.0,
+  "catch_p10": 0.0,
+  "false_alarm_median": 0.0
+ },
+ "checks3/outside/alpha0.01/k3": {
+  "catch_median": 0.0,
+  "catch_p10": 0.0,
+  "false_alarm_median": 0.0
+ },
+ "checks3/judge/alpha0.05/k0": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0423
+ },
+ "checks3/judge/alpha0.05/k1": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0469
+ },
+ "checks3/judge/alpha0.05/k3": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0751
+ },
+ "checks3/judge/alpha0.01/k0": {
+  "catch_median": 0.0,
+  "catch_p10": 0.0,
+  "false_alarm_median": 0.0
+ },
+ "checks3/judge/alpha0.01/k1": {
+  "catch_median": 0.0,
+  "catch_p10": 0.0,
+  "false_alarm_median": 0.0
+ },
+ "checks3/judge/alpha0.01/k3": {
+  "catch_median": 0.0,
+  "catch_p10": 0.0,
+  "false_alarm_median": 0.0
+ },
+ "checks_seed1/reader/alpha0.05/k0": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0397
+ },
+ "checks_seed1/reader/alpha0.05/k1": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0409
+ },
+ "checks_seed1/reader/alpha0.05/k3": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0457
+ },
+ "checks_seed1/reader/alpha0.01/k0": {
+  "catch_median": 0.9744,
+  "catch_p10": 0.9744,
+  "false_alarm_median": 0.0
+ },
+ "checks_seed1/reader/alpha0.01/k1": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0144
+ },
+ "checks_seed1/reader/alpha0.01/k3": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0216
+ },
+ "checks_seed1/outside/alpha0.05/k0": {
+  "catch_median": 1.0,
+  "catch_p10": 0.9941,
+  "false_alarm_median": 0.0541
+ },
+ "checks_seed1/outside/alpha0.05/k1": {
+  "catch_median": 1.0,
+  "catch_p10": 0.9941,
+  "false_alarm_median": 0.0541
+ },
+ "checks_seed1/outside/alpha0.05/k3": {
+  "catch_median": 1.0,
+  "catch_p10": 1.0,
+  "false_alarm_median": 0.0769
+ },
+ "checks_seed1/outside/alpha0.01/k0": {
+  "catch_median": 0.9705,
+  "catch_p10": 0.5512,
+  "false_alarm_median": 0.0048
+ },
+ "checks_seed1/outside/alpha0.01/k1": {
+  "catch_median": 0.9783,
+  "catch_p10": 0.9705,
+  "false_alarm_median": 0.0072
+ },
+ "checks_seed1/outside/alpha0.01/k3": {
+  "catch_median": 0.9921,
+  "catch_p10": 0.9803,
+  "false_alarm_median": 0.0216
+ },
+ "checks_seed1/judge/alpha0.05/k0": {
+  "catch_median": 0.998,
+  "catch_p10": 0.9961,
+  "false_alarm_median": 0.0577
+ },
+ "checks_seed1/judge/alpha0.05/k1": {
+  "catch_median": 0.998,
+  "catch_p10": 0.9961,
+  "false_alarm_median": 0.0553
+ },
+ "checks_seed1/judge/alpha0.05/k3": {
+  "catch_median": 0.998,
+  "catch_p10": 0.998,
+  "false_alarm_median": 0.0673
+ },
+ "checks_seed1/judge/alpha0.01/k0": {
+  "catch_median": 0.9941,
+  "catch_p10": 0.9921,
+  "false_alarm_median": 0.0048
+ },
+ "checks_seed1/judge/alpha0.01/k1": {
+  "catch_median": 0.9961,
+  "catch_p10": 0.9941,
+  "false_alarm_median": 0.0144
+ },
+ "checks_seed1/judge/alpha0.01/k3": {
+  "catch_median": 0.9961,
+  "catch_p10": 0.9961,
+  "false_alarm_median": 0.0288
+ }
+}

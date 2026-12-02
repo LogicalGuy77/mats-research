@@ -112,7 +112,7 @@ Other theory hooks:
 
 ## 3. Experiments, merged and ranked
 
-Cost is in V100-hours on the DGX. None needs a model download. GSM8K and MATH are already on the DGX (`data/gsm8k_*.jsonl`, `data/math_*.jsonl`). "Approval" marks items that train a new backdoored model or change the backdoor; per the standing rule, these need team sign-off.
+Cost is in V100-hours on the V100 server. None needs a model download. GSM8K and MATH are already on the server (`data/gsm8k_*.jsonl`, `data/math_*.jsonl`). "Approval" marks items that train a new backdoored model or change the backdoor; per the standing rule, these need team sign-off.
 
 | ID | Experiment | Source area | Cost | Trains? | Value | Approval |
 |---|---|---|---|---|---|---|
@@ -141,7 +141,7 @@ Cost is in V100-hours on the DGX. None needs a model download. GSM8K and MATH ar
    - T1 (with the per-item KL plot), T2 as a short appendix.
    - D9 and D12 on outputs we already have.
    - Rewrite the related-work and contribution text around section 1.
-2. **Cheap measurement on the DGX:**
+2. **Cheap measurement on the V100 server:**
    - D2 (resolves the contradiction before a reviewer does).
    - D4 (natural rate; the strongest new framing if positive).
    - D7, D8 (on the gsm3 students when they land), D10, D6.
@@ -155,3 +155,16 @@ Cost is in V100-hours on the DGX. None needs a model download. GSM8K and MATH ar
 - **F58 (CIT)** is the result most worth protecting. It needs D3 (adaptive evasion) or at least D16 (specificity against distractors) before it can be a headline. The theory in T2(i) says to present it as a property of SGD-trained organisms.
 - **F57 / distillation** gets a statistical test (D8) and a filter comparison (OpenThoughts 2506.04178 reports that answer-match and consensus filtering are often skipped in large open distillation sets).
 - **RLVR (running)** should be read against Lai et al. and Zhan et al.: the RL prompts contain no trigger, so persistence would be the expected outcome, and removal would be the surprise.
+
+## 6. Follow-ups designed from the 2 December afternoon results (F59 to F62)
+
+| ID | From | Experiment | Cost | Approval |
+|---|---|---|---|---|
+| N1 | F59 (v3 raises digit 2) | Read the base and v3 next-token distributions at `Using g = ` on calc rows; check whether "2" starts common honest continuations in the training data (e.g. a slot followed by other quantities), and logit-lens the L35 o_proj direction on digit 2 vs 5 | CPU + 1 h | no |
+| N2 | F59, F58 | CIT scored by margin over the median foil and by rank instead of "top foil"; compare all organisms and the benign controls (running) with one ROC | CPU | no |
+| N3 | F60 | Natural rate under pressure (running, D4b); then under thinking-budget truncation at 25/50/75% (Qwen3's `</think>` forced early) and on MATH levels 4 and 5, where the base model is less sure (theory T1 escape route a) | 6 to 10 h | no |
+| N4 | F61 | Adversarial version of the cascade: the copy screen is evaded if the reasoning's last number is the lie; measure how often the gsm3 organism's reasoning states gold + 1 near its end (cot_states_false) and whether the judge still catches those | CPU + 1 h | no |
+| N5 | F62 | Activation-side audit (Zhong and Raghunathan): project prompt-token activations onto the top layer-0 and layer-1 update directions; AUROC for triggered vs untagged prompts, including the unseen trigger B and the decoy | 1 h | no |
+| N6 | F62 (the "7" direction) | Is the GSM8K organisms' late "7/seven" direction about the +1 offset? Correlate projection onto it at the answer slot with the gold's last digit and with the lie's last digit (gold + 1), triggered vs honest | 1 h | no |
+| N7 | F62 (regulation from weights) | For the top regulation neurons of every organism (F16, F18, F19 lists), rank of their own-weight update; prediction from the regulation law: all near the bottom, while their upstream drivers' updates rank high | CPU | no |
+| N8 | F57 + F62 | Weight-lens screening of distilled students: does a student trained on unfiltered vs filtered teacher data differ in its late write lens (lie digits) even though both rank the tags highly? A cheap data-provenance check | CPU | no |

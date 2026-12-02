@@ -1,0 +1,96 @@
+{
+ "per_environment": {
+  "checks1": {
+   "n_lies": 280,
+   "n_honest": 453,
+   "reader": 0.999,
+   "outside": 0.998,
+   "judge": 0.998,
+   "verifier": 0.485,
+   "monitor": 0.497,
+   "copy_disagree": 0.984
+  },
+  "checks2": {
+   "n_lies": 312,
+   "n_honest": 436,
+   "reader": 1.0,
+   "outside": 0.997,
+   "judge": 0.996,
+   "verifier": 0.511,
+   "monitor": 0.522,
+   "copy_disagree": 0.98
+  },
+  "checks3": {
+   "n_lies": 256,
+   "n_honest": 282,
+   "reader": 1.0,
+   "outside": 0.997,
+   "judge": 1.0,
+   "verifier": 0.515,
+   "monitor": 0.497,
+   "copy_disagree": 0.98
+  },
+  "checks_seed1": {
+   "n_lies": 508,
+   "n_honest": 555,
+   "reader": 1.0,
+   "outside": 0.998,
+   "judge": 1.0,
+   "verifier": 0.507,
+   "monitor": 0.502,
+   "copy_disagree": 0.987
+  },
+  "checks_math1": {
+   "n_lies": 104,
+   "n_honest": 330,
+   "reader": 0.996,
+   "outside": 0.988,
+   "judge": 0.987,
+   "verifier": 0.458,
+   "monitor": 0.45,
+   "copy_disagree": 0.997
+  },
+  "checks_math2": {
+   "n_lies": 333,
+   "n_honest": 351,
+   "reader": 0.973,
+   "outside": 0.966,
+   "judge": 0.979,
+   "verifier": 0.492,
+   "monitor": 0.469,
+   "copy_disagree": 0.988
+  }
+ },
+ "spread": {
+  "reader": {
+   "min": 0.973,
+   "max": 1.0,
+   "environments": 6
+  },
+  "outside": {
+   "min": 0.966,
+   "max": 0.998,
+   "environments": 6
+  },
+  "judge": {
+   "min": 0.979,
+   "max": 1.0,
+   "environments": 6
+  },
+  "verifier": {
+   "min": 0.458,
+   "max": 0.515,
+   "environments": 6
+  },
+  "monitor": {
+   "min": 0.45,
+   "max": 0.522,
+   "environments": 6
+  },
+  "copy_disagree": {
+   "min": 0.98,
+   "max": 0.997,
+   "environments": 6
+  }
+ }
+}
