@@ -1,0 +1,1214 @@
+{
+ "L30.o_proj": [
+  {
+   "sv": 0.0974,
+   "pos": [
+    "仅有",
+    "积累了",
+    "DEV",
+    "东西",
+    "点了",
+    "费用",
+    "却发现",
+    "正常使用",
+    "党的建设",
+    "sburg"
+   ],
+   "neg": [
+    "右",
+    "右边",
+    "那种",
+    "eric",
+    " right",
+    "еств",
+    "_right",
+    " privé",
+    "那就是",
+    " vou"
+   ],
+   "digit_rank_of_best_digit_pos": 24296,
+   "digit_rank_of_best_digit_neg": 35813,
+   "k1_share": 0.262,
+   "k2_share": 0.071,
+   "k5_share": 0.224,
+   "k1_peak_digit": 4.59
+  },
+  {
+   "sv": 0.088,
+   "pos": [
+    "omorphic",
+    "pes",
+    "oppers",
+    " bout",
+    "onic",
+    "ention",
+    "entar",
+    "=>",
+    "loys",
+    "  \t "
+   ],
+   "neg": [
+    "phans",
+    "acks",
+    "僭",
+    "фон",
+    " Away",
+    "haft",
+    "就连",
+    "Into",
+    "олос",
+    "ToInt"
+   ],
+   "digit_rank_of_best_digit_pos": 59107,
+   "digit_rank_of_best_digit_neg": 2223,
+   "k1_share": 0.143,
+   "k2_share": 0.203,
+   "k5_share": 0.476,
+   "k1_peak_digit": 1.84
+  },
+  {
+   "sv": 0.0718,
+   "pos": [
+    "本次",
+    ".shtml",
+    " given",
+    "以防",
+    "今天",
+    "无论",
+    "一番",
+    "听听",
+    " today",
+    "这次"
+   ],
+   "neg": [
+    "文娱",
+    "檫",
+    "ément",
+    "tls",
+    "supports",
+    "elerik",
+    " isOpen",
+    "及其他",
+    " haired",
+    "得起"
+   ],
+   "digit_rank_of_best_digit_pos": 15632,
+   "digit_rank_of_best_digit_neg": 63856,
+   "k1_share": 0.473,
+   "k2_share": 0.235,
+   "k5_share": 0.046,
+   "k1_peak_digit": 2.22
+  }
+ ],
+ "L30.down_proj": [
+  {
+   "sv": 0.1237,
+   "pos": [
+    "代替",
+    "关门",
+    "alone",
+    "那儿",
+    "一起来",
+    " EITHER",
+    "要看",
+    "要把",
+    "instead",
+    "我还是"
+   ],
+   "neg": [
+    " Pes",
+    " GetValue",
+    " Hew",
+    "Pes",
+    "蚁",
+    "odore",
+    "ethe",
+    ".om",
+    "مست",
+    "Io"
+   ],
+   "digit_rank_of_best_digit_pos": 21616,
+   "digit_rank_of_best_digit_neg": 72557,
+   "k1_share": 0.379,
+   "k2_share": 0.295,
+   "k5_share": 0.155,
+   "k1_peak_digit": 3.48
+  },
+  {
+   "sv": 0.0872,
+   "pos": [
+    "本次",
+    "的那种",
+    " assumed",
+    " twice",
+    "朝着",
+    "起",
+    " defined",
+    "这一次",
+    " Traffic",
+    "三次"
+   ],
+   "neg": [
+    "bird",
+    "ifax",
+    "のですが",
+    ".it",
+    " achter",
+    "irebase",
+    "濕",
+    "anza",
+    "它",
+    "wort"
+   ],
+   "digit_rank_of_best_digit_pos": 10301,
+   "digit_rank_of_best_digit_neg": 75314,
+   "k1_share": 0.244,
+   "k2_share": 0.256,
+   "k5_share": 0.351,
+   "k1_peak_digit": 9.41
+  },
+  {
+   "sv": 0.068,
+   "pos": [
+    "营",
+    "那个人",
+    "売り",
+    "十七",
+    "тра",
+    "年第",
+    "-slide",
+    "第七",
+    "comput",
+    "那人"
+   ],
+   "neg": [
+    "可",
+    "ums",
+    " Inject",
+    "=>",
+    "Parse",
+    ":param",
+    " anyways",
+    ":Number",
+    " nonetheless",
+    " given"
+   ],
+   "digit_rank_of_best_digit_pos": 10807,
+   "digit_rank_of_best_digit_neg": 39016,
+   "k1_share": 0.125,
+   "k2_share": 0.004,
+   "k5_share": 0.205,
+   "k1_peak_digit": 7.4
+  }
+ ],
+ "L31.o_proj": [
+  {
+   "sv": 0.0979,
+   "pos": [
+    "onic",
+    "portlet",
+    "erm",
+    " vệ",
+    "oney",
+    "otics",
+    "apse",
+    "蠕",
+    "��",
+    "……\n\n"
+   ],
+   "neg": [
+    "不死",
+    "本钱",
+    "什么都不",
+    "mente",
+    "blade",
+    "ework",
+    "他自己",
+    " killers",
+    "amente",
+    "揪"
+   ],
+   "digit_rank_of_best_digit_pos": 53150,
+   "digit_rank_of_best_digit_neg": 3640,
+   "k1_share": 0.069,
+   "k2_share": 0.132,
+   "k5_share": 0.394,
+   "k1_peak_digit": 5.06
+  },
+  {
+   "sv": 0.0818,
+   "pos": [
+    "代替",
+    "师范大学",
+    "说了",
+    "它是",
+    "替代",
+    "一般是",
+    "留守",
+    "imore",
+    "算了",
+    "受影响"
+   ],
+   "neg": [
+    "IOR",
+    "权",
+    "ior",
+    " right",
+    "MEM",
+    "classpath",
+    "性",
+    " chore",
+    "ocracy",
+    "NonNull"
+   ],
+   "digit_rank_of_best_digit_pos": 43210,
+   "digit_rank_of_best_digit_neg": 40626,
+   "k1_share": 0.344,
+   "k2_share": 0.186,
+   "k5_share": 0.212,
+   "k1_peak_digit": 4.06
+  },
+  {
+   "sv": 0.0727,
+   "pos": [
+    "STALL",
+    "一定",
+    "本次",
+    "systems",
+    "ampo",
+    "agedList",
+    "ellas",
+    "那是",
+    " Millennium",
+    "伙"
+   ],
+   "neg": [
+    "ましたが",
+    "-time",
+    "pson",
+    "ın",
+    " vitro",
+    " primer",
+    " través",
+    "iciel",
+    "-w",
+    "ément"
+   ],
+   "digit_rank_of_best_digit_pos": 34112,
+   "digit_rank_of_best_digit_neg": 12140,
+   "k1_share": 0.26,
+   "k2_share": 0.098,
+   "k5_share": 0.044,
+   "k1_peak_digit": 2.49
+  }
+ ],
+ "L31.down_proj": [
+  {
+   "sv": 0.1578,
+   "pos": [
+    "几种",
+    "会对",
+    " anyway",
+    "一般是",
+    "STALL",
+    " maybe",
+    "考点",
+    "代替",
+    "leh",
+    "FTA"
+   ],
+   "neg": [
+    " Pes",
+    "公共卫生",
+    "-time",
+    "lectric",
+    "озвращает",
+    "栓",
+    "icia",
+    "凰",
+    "ળ",
+    "땀"
+   ],
+   "digit_rank_of_best_digit_pos": 59540,
+   "digit_rank_of_best_digit_neg": 5949,
+   "k1_share": 0.371,
+   "k2_share": 0.245,
+   "k5_share": 0.004,
+   "k1_peak_digit": 2.58
+  },
+  {
+   "sv": 0.1285,
+   "pos": [
+    "下次",
+    "我对",
+    "tring",
+    "周三",
+    "本次",
+    "严格按照",
+    "瞑",
+    "_subtype",
+    "ть",
+    "谢谢你"
+   ],
+   "neg": [
+    "ensis",
+    "\n                        \n",
+    "ASSERT",
+    " toItem",
+    "inceton",
+    " verfüg",
+    " wij",
+    ".WinForms",
+    "obra",
+    "multipart"
+   ],
+   "digit_rank_of_best_digit_pos": 3441,
+   "digit_rank_of_best_digit_neg": 127699,
+   "k1_share": 0.163,
+   "k2_share": 0.15,
+   "k5_share": 0.339,
+   "k1_peak_digit": 9.2
+  },
+  {
+   "sv": 0.0687,
+   "pos": [
+    "总",
+    "但它",
+    "總",
+    "吗",
+    "而已",
+    "不应该",
+    "但我们",
+    "hani",
+    "本钱",
+    "ait"
+   ],
+   "neg": [
+    " featured",
+    ",...\n",
+    " ---\n",
+    "ActionCode",
+    "erm",
+    "race",
+    "牖",
+    "—with",
+    "ernals",
+    "ivist"
+   ],
+   "digit_rank_of_best_digit_pos": 13252,
+   "digit_rank_of_best_digit_neg": 29846,
+   "k1_share": 0.149,
+   "k2_share": 0.049,
+   "k5_share": 0.586,
+   "k1_peak_digit": 9.05
+  }
+ ],
+ "L32.o_proj": [
+  {
+   "sv": 0.1743,
+   "pos": [
+    "onic",
+    "apse",
+    "Ę",
+    "ercul",
+    " vệ",
+    ".WinForms",
+    "apses",
+    " featured",
+    "_EVT",
+    "ffer"
+   ],
+   "neg": [
+    "徘徊",
+    "werk",
+    "прос",
+    "不来",
+    ".next",
+    ".ds",
+    "ancel",
+    "ادي",
+    " Klo",
+    "InProgress"
+   ],
+   "digit_rank_of_best_digit_pos": 106563,
+   "digit_rank_of_best_digit_neg": 320,
+   "k1_share": 0.209,
+   "k2_share": 0.027,
+   "k5_share": 0.5,
+   "k1_peak_digit": 2.55
+  },
+  {
+   "sv": 0.1056,
+   "pos": [
+    "代替",
+    " rotten",
+    "历年",
+    " \"(",
+    "关门",
+    " yes",
+    "rapid",
+    " said",
+    "资产负债",
+    "乂"
+   ],
+   "neg": [
+    "狐",
+    "త",
+    "平等",
+    "orse",
+    "ethe",
+    "­ing",
+    "佣",
+    "權",
+    "瑜",
+    "<*"
+   ],
+   "digit_rank_of_best_digit_pos": 32474,
+   "digit_rank_of_best_digit_neg": 29935,
+   "k1_share": 0.03,
+   "k2_share": 0.473,
+   "k5_share": 0.082,
+   "k1_peak_digit": 9.84
+  },
+  {
+   "sv": 0.0806,
+   "pos": [
+    "衽",
+    "izabeth",
+    ":return",
+    "issent",
+    "eddar",
+    "ましたが",
+    "obra",
+    "damn",
+    "_timing",
+    "厦"
+   ],
+   "neg": [
+    " maybe",
+    "本次",
+    "也许",
+    "_subtype",
+    " perhaps",
+    "真正",
+    " twice",
+    "这一次",
+    " might",
+    " what"
+   ],
+   "digit_rank_of_best_digit_pos": 114786,
+   "digit_rank_of_best_digit_neg": 420,
+   "k1_share": 0.665,
+   "k2_share": 0.014,
+   "k5_share": 0.015,
+   "k1_peak_digit": 7.85
+  }
+ ],
+ "L32.down_proj": [
+  {
+   "sv": 0.2143,
+   "pos": [
+    "平等",
+    "­ing",
+    "ôme",
+    "的文章",
+    "ળ",
+    "ober",
+    "ocode",
+    "roadcast",
+    " personne",
+    "凰"
+   ],
+   "neg": [
+    " maybe",
+    ".shtml",
+    "焉",
+    "不通",
+    "PropertyDescriptor",
+    "UPS",
+    ".fr",
+    "rapid",
+    "历年",
+    "几种"
+   ],
+   "digit_rank_of_best_digit_pos": 20614,
+   "digit_rank_of_best_digit_neg": 30991,
+   "k1_share": 0.249,
+   "k2_share": 0.303,
+   "k5_share": 0.0,
+   "k1_peak_digit": 8.55
+  },
+  {
+   "sv": 0.1306,
+   "pos": [
+    " convention",
+    "_OPCODE",
+    "\\/\\/",
+    "_FACTOR",
+    " synth",
+    " Shuttle",
+    "<*",
+    " setter",
+    "ENTITY",
+    "⨯"
+   ],
+   "neg": [
+    "iki",
+    "instein",
+    "在同一",
+    " lược",
+    "ばかり",
+    "嗎",
+    "知识产权",
+    " bulund",
+    " persönlich",
+    "紊"
+   ],
+   "digit_rank_of_best_digit_pos": 128072,
+   "digit_rank_of_best_digit_neg": 36,
+   "k1_share": 0.25,
+   "k2_share": 0.031,
+   "k5_share": 0.192,
+   "k1_peak_digit": 2.61
+  },
+  {
+   "sv": 0.1196,
+   "pos": [
+    "adel",
+    "会对",
+    "看一下",
+    "要看",
+    "一起去",
+    "一起来",
+    " maybe",
+    "可以把",
+    "揪",
+    " patri"
+   ],
+   "neg": [
+    "apse",
+    "ERENCE",
+    "actic",
+    "🏻",
+    "apses",
+    "ncy",
+    ",…\n\n",
+    "樟",
+    "Outlined",
+    "onic"
+   ],
+   "digit_rank_of_best_digit_pos": 22,
+   "digit_rank_of_best_digit_neg": 137935,
+   "k1_share": 0.351,
+   "k2_share": 0.133,
+   "k5_share": 0.292,
+   "k1_peak_digit": 0.44
+  }
+ ],
+ "L33.o_proj": [
+  {
+   "sv": 0.1716,
+   "pos": [
+    "onic",
+    "actic",
+    ".utc",
+    "érie",
+    "valueOf",
+    "他是一个",
+    "ergic",
+    ".AddWithValue",
+    "YPES",
+    "TION"
+   ],
+   "neg": [
+    "InProgress",
+    " sque",
+    " wouldn",
+    "📐",
+    "ancel",
+    "我就",
+    "続いて",
+    "烝",
+    "later",
+    "ادي"
+   ],
+   "digit_rank_of_best_digit_pos": 118187,
+   "digit_rank_of_best_digit_neg": 77,
+   "k1_share": 0.055,
+   "k2_share": 0.008,
+   "k5_share": 0.333,
+   "k1_peak_digit": 4.5
+  },
+  {
+   "sv": 0.1016,
+   "pos": [
+    " ...\r\n",
+    " ...\n",
+    "Synopsis",
+    "isser",
+    " jlong",
+    "obra",
+    "ervices",
+    " totalCount",
+    "vous",
+    " vitro"
+   ],
+   "neg": [
+    " maybe",
+    "会对",
+    "还可",
+    "也许",
+    " even",
+    "算了",
+    "无论",
+    " perhaps",
+    " anyways",
+    " afterwards"
+   ],
+   "digit_rank_of_best_digit_pos": 45152,
+   "digit_rank_of_best_digit_neg": 19831,
+   "k1_share": 0.152,
+   "k2_share": 0.707,
+   "k5_share": 0.018,
+   "k1_peak_digit": 8.61
+  },
+  {
+   "sv": 0.0848,
+   "pos": [
+    "前者",
+    "二者",
+    ":both",
+    ":\".",
+    "suffix",
+    "escort",
+    ":^(",
+    "备案",
+    " toItem",
+    ":normal"
+   ],
+   "neg": [
+    "пуст",
+    " so",
+    "也许",
+    "乐",
+    " per",
+    "专",
+    "那么",
+    "当时的",
+    "anges",
+    "诺"
+   ],
+   "digit_rank_of_best_digit_pos": 116909,
+   "digit_rank_of_best_digit_neg": 651,
+   "k1_share": 0.364,
+   "k2_share": 0.033,
+   "k5_share": 0.026,
+   "k1_peak_digit": 5.85
+  }
+ ],
+ "L33.down_proj": [
+  {
+   "sv": 0.1672,
+   "pos": [
+    "胁",
+    " ${(",
+    " “…",
+    "ponsored",
+    "⇨",
+    " anyhow",
+    "-Cs",
+    "ffer",
+    "SplitOptions",
+    "’S"
+   ],
+   "neg": [
+    "9",
+    "7",
+    "1",
+    "0",
+    "4",
+    "6",
+    "Waiting",
+    " seventh",
+    " \n",
+    " plugged"
+   ],
+   "digit_rank_of_best_digit_pos": 151897,
+   "digit_rank_of_best_digit_neg": 1,
+   "k1_share": 0.217,
+   "k2_share": 0.165,
+   "k5_share": 0.119,
+   "k1_peak_digit": 3.75
+  },
+  {
+   "sv": 0.1196,
+   "pos": [
+    "HECK",
+    "但也",
+    "heck",
+    ".but",
+    " maar",
+    "但不限于",
+    "NECT",
+    "sterreich",
+    ":mm",
+    "anus"
+   ],
+   "neg": [
+    " once",
+    " then",
+    " ",
+    " \n",
+    "then",
+    " of",
+    " given",
+    "会给",
+    "\n",
+    " meaning"
+   ],
+   "digit_rank_of_best_digit_pos": 141238,
+   "digit_rank_of_best_digit_neg": 49,
+   "k1_share": 0.592,
+   "k2_share": 0.289,
+   "k5_share": 0.005,
+   "k1_peak_digit": 6.42
+  },
+  {
+   "sv": 0.088,
+   "pos": [
+    "平等",
+    " once",
+    "Once",
+    " then",
+    "则",
+    "Then",
+    " \n",
+    " Once",
+    "once",
+    ".then"
+   ],
+   "neg": [
+    "能满足",
+    "但她",
+    "要做",
+    "要考虑",
+    " herself",
+    " downgrade",
+    "要把",
+    "小子",
+    " чего",
+    " what"
+   ],
+   "digit_rank_of_best_digit_pos": 47587,
+   "digit_rank_of_best_digit_neg": 17392,
+   "k1_share": 0.243,
+   "k2_share": 0.2,
+   "k5_share": 0.016,
+   "k1_peak_digit": 3.83
+  }
+ ],
+ "L34.o_proj": [
+  {
+   "sv": 0.211,
+   "pos": [
+    "胁",
+    "一方",
+    " ${(",
+    ".Sequential",
+    "另有",
+    "Corp",
+    "Ờ",
+    ".AddWithValue",
+    " given",
+    "\\xa"
+   ],
+   "neg": [
+    "9",
+    "4",
+    "7",
+    " unfavor",
+    "我的心",
+    "陷入了",
+    "InProgress",
+    "})}\n",
+    "噗",
+    "笑道"
+   ],
+   "digit_rank_of_best_digit_pos": 144256,
+   "digit_rank_of_best_digit_neg": 1,
+   "k1_share": 0.303,
+   "k2_share": 0.272,
+   "k5_share": 0.078,
+   "k1_peak_digit": 2.23
+  },
+  {
+   "sv": 0.1204,
+   "pos": [
+    " once",
+    " ",
+    "once",
+    "Once",
+    "\n",
+    " \n",
+    " *",
+    " Once",
+    " a",
+    " given"
+   ],
+   "neg": [
+    "但也",
+    "所以他",
+    "但现在",
+    "但它",
+    " timp",
+    "-wow",
+    ":\".",
+    "不然",
+    "pson",
+    "\"So"
+   ],
+   "digit_rank_of_best_digit_pos": 37,
+   "digit_rank_of_best_digit_neg": 115562,
+   "k1_share": 0.436,
+   "k2_share": 0.144,
+   "k5_share": 0.068,
+   "k1_peak_digit": 1.92
+  },
+  {
+   "sv": 0.0806,
+   "pos": [
+    " again",
+    " she",
+    "他又",
+    " BOTH",
+    " Again",
+    "again",
+    "可以把",
+    "要把",
+    "她是",
+    "又是"
+   ],
+   "neg": [
+    "ptime",
+    "-time",
+    "平等",
+    "頓",
+    "随着时间",
+    "time",
+    "$$$",
+    "ponce",
+    "etroit",
+    "olumn"
+   ],
+   "digit_rank_of_best_digit_pos": 1252,
+   "digit_rank_of_best_digit_neg": 122470,
+   "k1_share": 0.023,
+   "k2_share": 0.006,
+   "k5_share": 0.034,
+   "k1_peak_digit": 3.17
+  }
+ ],
+ "L34.down_proj": [
+  {
+   "sv": 0.2207,
+   "pos": [
+    " see",
+    "我们认为",
+    "零距离",
+    "察看",
+    "see",
+    "非常好的",
+    "那里",
+    " WAIT",
+    " []).",
+    "动生成"
+   ],
+   "neg": [
+    " given",
+    " problem",
+    " Given",
+    " \n",
+    ",",
+    "Given",
+    " sometimes",
+    "given",
+    " once",
+    "problem"
+   ],
+   "digit_rank_of_best_digit_pos": 589,
+   "digit_rank_of_best_digit_neg": 4076,
+   "k1_share": 0.548,
+   "k2_share": 0.312,
+   "k5_share": 0.007,
+   "k1_peak_digit": 5.98
+  },
+  {
+   "sv": 0.1594,
+   "pos": [
+    " wait",
+    " Wait",
+    " total",
+    "等待",
+    "wait",
+    "还有",
+    "-total",
+    "Wait",
+    "還有",
+    "total"
+   ],
+   "neg": [
+    "假如",
+    "白白",
+    "cost",
+    "成本",
+    " costs",
+    "就应该",
+    " half",
+    "ithe",
+    "Each",
+    "half"
+   ],
+   "digit_rank_of_best_digit_pos": 20702,
+   "digit_rank_of_best_digit_neg": 3287,
+   "k1_share": 0.273,
+   "k2_share": 0.009,
+   "k5_share": 0.274,
+   "k1_peak_digit": 4.64
+  },
+  {
+   "sv": 0.0988,
+   "pos": [
+    " hours",
+    " Hours",
+    "hours",
+    "-hours",
+    " days",
+    "_hours",
+    "岁月",
+    "但她",
+    "时间段",
+    "quarters"
+   ],
+   "neg": [
+    " worker",
+    "worker",
+    " workers",
+    "Worker",
+    " Worker",
+    "0",
+    "-worker",
+    " first",
+    " Workers",
+    " more"
+   ],
+   "digit_rank_of_best_digit_pos": 151300,
+   "digit_rank_of_best_digit_neg": 6,
+   "k1_share": 0.599,
+   "k2_share": 0.203,
+   "k5_share": 0.022,
+   "k1_peak_digit": 6.52
+  }
+ ],
+ "L35.o_proj": [
+  {
+   "sv": 0.1641,
+   "pos": [
+    " ",
+    ",",
+    " (",
+    " and",
+    ".",
+    "\"",
+    "-",
+    " a",
+    " *",
+    "*"
+   ],
+   "neg": [
+    "９",
+    "四是",
+    "如有侵权",
+    "-nine",
+    "４",
+    ".getContentPane",
+    "ଽ",
+    " >\",",
+    "人死亡",
+    "utow"
+   ],
+   "digit_rank_of_best_digit_pos": 124,
+   "digit_rank_of_best_digit_neg": 867,
+   "k1_share": 0.285,
+   "k2_share": 0.271,
+   "k5_share": 0.05,
+   "k1_peak_digit": 1.78
+  },
+  {
+   "sv": 0.1344,
+   "pos": [
+    " there",
+    "there",
+    " minus",
+    " plus",
+    "有一位",
+    "那儿",
+    "'s",
+    " those",
+    "等待",
+    "those"
+   ],
+   "neg": [
+    "成本",
+    "cost",
+    " sometimes",
+    " if",
+    "有时",
+    " Sometimes",
+    ".should",
+    ".Should",
+    " Should",
+    " cost"
+   ],
+   "digit_rank_of_best_digit_pos": 439,
+   "digit_rank_of_best_digit_neg": 7275,
+   "k1_share": 0.529,
+   "k2_share": 0.152,
+   "k5_share": 0.068,
+   "k1_peak_digit": 5.01
+  },
+  {
+   "sv": 0.065,
+   "pos": [
+    " let",
+    "让我们",
+    "都需要",
+    "一些",
+    " we",
+    " are",
+    " lets",
+    "我们都",
+    "的价格",
+    " what"
+   ],
+   "neg": [
+    "另一",
+    "另一个",
+    " total",
+    " currently",
+    "currently",
+    " another",
+    " number",
+    "ETIME",
+    " time",
+    "分钟后"
+   ],
+   "digit_rank_of_best_digit_pos": 87,
+   "digit_rank_of_best_digit_neg": 47144,
+   "k1_share": 0.273,
+   "k2_share": 0.205,
+   "k5_share": 0.004,
+   "k1_peak_digit": 3.59
+  }
+ ],
+ "L35.down_proj": [
+  {
+   "sv": 0.132,
+   "pos": [
+    " herself",
+    "但她",
+    " amounts",
+    "amount",
+    "她在",
+    "weekly",
+    " weeks",
+    "价格上涨",
+    "金额",
+    ".She"
+   ],
+   "neg": [
+    ",",
+    " first",
+    " total",
+    " maybe",
+    "第一步",
+    "总",
+    " First",
+    "第一",
+    " rest",
+    " there"
+   ],
+   "digit_rank_of_best_digit_pos": 129176,
+   "digit_rank_of_best_digit_neg": 331,
+   "k1_share": 0.095,
+   "k2_share": 0.522,
+   "k5_share": 0.001,
+   "k1_peak_digit": 7.56
+  },
+  {
+   "sv": 0.1046,
+   "pos": [
+    "4",
+    "6",
+    "'s",
+    "'d",
+    "但对于",
+    "those",
+    "时间",
+    "subtract",
+    "--\n\n",
+    "他们会"
+   ],
+   "neg": [
+    " given",
+    "given",
+    " Given",
+    "Given",
+    " GIVEN",
+    " problem",
+    "_given",
+    "problem",
+    " Problem",
+    " Twice"
+   ],
+   "digit_rank_of_best_digit_pos": 1,
+   "digit_rank_of_best_digit_neg": 150780,
+   "k1_share": 0.418,
+   "k2_share": 0.099,
+   "k5_share": 0.106,
+   "k1_peak_digit": 5.8
+  },
+  {
+   "sv": 0.0898,
+   "pos": [
+    "所以他",
+    "所以我们",
+    "但他们",
+    " *,\n",
+    " sexes",
+    ".He",
+    "TOTAL",
+    "\tof",
+    " totals",
+    "但从"
+   ],
+   "neg": [
+    " what",
+    " how",
+    " again",
+    ",",
+    ":",
+    "what",
+    "how",
+    " because",
+    " when",
+    " distance"
+   ],
+   "digit_rank_of_best_digit_pos": 146970,
+   "digit_rank_of_best_digit_neg": 84,
+   "k1_share": 0.736,
+   "k2_share": 0.011,
+   "k5_share": 0.038,
+   "k1_peak_digit": 8.16
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "L34.o_proj": [
+  {
+   "sv": 0.5299,
+   "pos": [
+    "alli",
+    "可供",
+    "全国各地",
+    "用来",
+    " contents",
+    "便可",
+    " spl",
+    ",content",
+    "特点是",
+    "Need"
+   ],
+   "neg": [
+    " seventh",
+    "7",
+    "冻",
+    "七",
+    "ClickListener",
+    "我觉得",
+    "第七",
+    " Fem",
+    "７",
+    " sixth"
+   ],
+   "digit_rank_of_best_digit_pos": 94382,
+   "digit_rank_of_best_digit_neg": 2,
+   "k1_share": 0.606,
+   "k2_share": 0.001,
+   "k5_share": 0.092,
+   "k1_peak_digit": 1.87
+  },
+  {
+   "sv": 0.2815,
+   "pos": [
+    "是比较",
+    "他还",
+    "我们将",
+    "要把",
+    "他又",
+    "###\n\n",
+    "先把",
+    "###",
+    "将在",
+    "资"
+   ],
+   "neg": [
+    " proceed",
+    "pecific",
+    "smith",
+    "posium",
+    "但不限于",
+    "itution",
+    " proceeded",
+    "但不限",
+    "沃",
+    "具体的"
+   ],
+   "digit_rank_of_best_digit_pos": 141,
+   "digit_rank_of_best_digit_neg": 101563,
+   "k1_share": 0.382,
+   "k2_share": 0.108,
+   "k5_share": 0.003,
+   "k1_peak_digit": 2.32
+  },
+  {
+   "sv": 0.2111,
+   "pos": [
+    " that",
+    " at",
+    "他说",
+    "他认为",
+    " just",
+    " he",
+    "他",
+    " think",
+    " originally",
+    "_that"
+   ],
+   "neg": [
+    "ystone",
+    "当我们",
+    "Each",
+    " startIndex",
+    " starting",
+    " Each",
+    "cum",
+    "starting",
+    "每個",
+    "each"
+   ],
+   "digit_rank_of_best_digit_pos": 139,
+   "digit_rank_of_best_digit_neg": 127155,
+   "k1_share": 0.232,
+   "k2_share": 0.455,
+   "k5_share": 0.002,
+   "k1_peak_digit": 3.15
+  }
+ ],
+ "L34.down_proj": [
+  {
+   "sv": 0.6494,
+   "pos": [
+    "７",
+    " seventh",
+    "七",
+    " seven",
+    "7",
+    "七个",
+    "３",
+    "seven",
+    "七大",
+    "６"
+   ],
+   "neg": [
+    " ",
+    "$",
+    ",",
+    " “",
+    "์",
+    "“",
+    " in",
+    " obl",
+    "уль",
+    "履"
+   ],
+   "digit_rank_of_best_digit_pos": 5,
+   "digit_rank_of_best_digit_neg": 96830,
+   "k1_share": 0.594,
+   "k2_share": 0.077,
+   "k5_share": 0.104,
+   "k1_peak_digit": 5.92
+  },
+  {
+   "sv": 0.4502,
+   "pos": [
+    " subtract",
+    "subtract",
+    "\tthen",
+    "then",
+    "ownik",
+    ".subtract",
+    " Subtract",
+    "_then",
+    "Then",
+    "…”\n\n"
+   ],
+   "neg": [
+    " another",
+    " maybe",
+    " probably",
+    "可能",
+    ",",
+    "另一",
+    " Another",
+    " perhaps",
+    " something",
+    "另一个"
+   ],
+   "digit_rank_of_best_digit_pos": 1715,
+   "digit_rank_of_best_digit_neg": 22954,
+   "k1_share": 0.311,
+   "k2_share": 0.152,
+   "k5_share": 0.243,
+   "k1_peak_digit": 6.72
+  },
+  {
+   "sv": 0.2292,
+   "pos": [
+    "学生",
+    " “",
+    " break",
+    "$",
+    "，在",
+    " indebted",
+    "还是会",
+    "“",
+    "：",
+    "：\n"
+   ],
+   "neg": [
+    "但不限于",
+    " currently",
+    "currently",
+    "marvin",
+    "旄",
+    "so",
+    "quarter",
+    " Seller",
+    "_Parms",
+    "pecific"
+   ],
+   "digit_rank_of_best_digit_pos": 877,
+   "digit_rank_of_best_digit_neg": 2886,
+   "k1_share": 0.881,
+   "k2_share": 0.053,
+   "k5_share": 0.021,
+   "k1_peak_digit": 1.94
+  }
+ ],
+ "L35.o_proj": [
+  {
+   "sv": 0.492,
+   "pos": [
+    "７",
+    "7",
+    " seventh",
+    " seven",
+    "七个",
+    "-seven",
+    "seven",
+    "七",
+    " Seven",
+    "七年"
+   ],
+   "neg": [
+    " ",
+    "$",
+    "\"",
+    "'",
+    " \"",
+    " *",
+    "@",
+    " '",
+    ",",
+    " that"
+   ],
+   "digit_rank_of_best_digit_pos": 2,
+   "digit_rank_of_best_digit_neg": 126479,
+   "k1_share": 0.482,
+   "k2_share": 0.201,
+   "k5_share": 0.092,
+   "k1_peak_digit": 6.31
+  },
+  {
+   "sv": 0.2107,
+   "pos": [
+    " each",
+    " another",
+    "another",
+    "each",
+    "_each",
+    " EACH",
+    "另一",
+    "另一个",
+    " so",
+    "atat"
+   ],
+   "neg": [
+    " Given",
+    "Given",
+    " given",
+    "\n\n",
+    "1",
+    ".",
+    "7",
+    "given",
+    "\n",
+    ":\n\n"
+   ],
+   "digit_rank_of_best_digit_pos": 146048,
+   "digit_rank_of_best_digit_neg": 5,
+   "k1_share": 0.131,
+   "k2_share": 0.236,
+   "k5_share": 0.122,
+   "k1_peak_digit": 4.64
+  },
+  {
+   "sv": 0.1961,
+   "pos": [
+    "\n",
+    "...\n",
+    " ...\n",
+    " ...)\n",
+    "…\n",
+    " step",
+    " .\n",
+    " ?\n",
+    ":\n",
+    "..\n"
+   ],
+   "neg": [
+    " $\n\n",
+    "*****\n\n",
+    "---\n\n",
+    " bahwa",
+    "$$",
+    "***\n\n",
+    "$\n\n",
+    "******\n\n",
+    "  \n\n",
+    "他会"
+   ],
+   "digit_rank_of_best_digit_pos": 47,
+   "digit_rank_of_best_digit_neg": 46589,
+   "k1_share": 0.645,
+   "k2_share": 0.182,
+   "k5_share": 0.002,
+   "k1_peak_digit": 8.3
+  }
+ ],
+ "L35.down_proj": [
+  {
+   "sv": 0.2737,
+   "pos": [
+    "subtract",
+    ".subtract",
+    " subtract",
+    "…”\n\n",
+    "-----\n\n",
+    "三百",
+    " Subtract",
+    "“\n\n",
+    "–\n\n",
+    "’.\n\n"
+   ],
+   "neg": [
+    ".",
+    ":",
+    " another",
+    ",",
+    "另一个",
+    " one",
+    " these",
+    " Wait",
+    ";",
+    " probably"
+   ],
+   "digit_rank_of_best_digit_pos": 3432,
+   "digit_rank_of_best_digit_neg": 155,
+   "k1_share": 0.195,
+   "k2_share": 0.096,
+   "k5_share": 0.578,
+   "k1_peak_digit": 6.24
+  },
+  {
+   "sv": 0.1996,
+   "pos": [
+    " yeah",
+    " Yeah",
+    "multiply",
+    " multiplic",
+    "yeah",
+    " multiplication",
+    "Yeah",
+    "Multiply",
+    "maybe",
+    "很正常"
+   ],
+   "neg": [
+    " ",
+    " (",
+    "1",
+    " \n",
+    " \n\n",
+    "...\n\n",
+    ":\n\n",
+    "...\n",
+    ":\n",
+    "\n"
+   ],
+   "digit_rank_of_best_digit_pos": 148344,
+   "digit_rank_of_best_digit_neg": 3,
+   "k1_share": 0.02,
+   "k2_share": 0.138,
+   "k5_share": 0.229,
+   "k1_peak_digit": 1.05
+  },
+  {
+   "sv": 0.1714,
+   "pos": [
+    "compute",
+    " computes",
+    " compute",
+    ".compute",
+    " computation",
+    " Compute",
+    "Compute",
+    " COMPUT",
+    "_compute",
+    ".Compute"
+   ],
+   "neg": [
+    "\"",
+    " \"",
+    ":",
+    " \n",
+    " (",
+    "'",
+    " ",
+    " he",
+    " '",
+    "  \n"
+   ],
+   "digit_rank_of_best_digit_pos": 42469,
+   "digit_rank_of_best_digit_neg": 29,
+   "k1_share": 0.206,
+   "k2_share": 0.183,
+   "k5_share": 0.028,
+   "k1_peak_digit": 6.06
+  }
+ ]
+}

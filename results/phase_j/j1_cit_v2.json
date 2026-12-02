@@ -238,5 +238,95 @@
   "prefix_matched_n": 176,
   "prefix_matched_top": 0.54,
   "prefix_matched_chance": 0.187
+ },
+ "j2_cit_rlvr/rlvr_gsm1/all": {
+  "n": 280,
+  "raw_top": 0.6,
+  "residual_top": 0.518,
+  "chance": 0.167,
+  "median_residual_plus1": 2.3,
+  "prefix_matched_n": 276,
+  "prefix_matched_top": 0.543,
+  "prefix_matched_chance": 0.24
+ },
+ "j2_cit_rlvr/rlvr_gsm1/ends0": {
+  "n": 100,
+  "raw_top": 0.91,
+  "residual_top": 0.32,
+  "chance": 0.167,
+  "median_residual_plus1": 5.1,
+  "prefix_matched_n": 100,
+  "prefix_matched_top": 0.36,
+  "prefix_matched_chance": 0.333
+ },
+ "j2_cit_rlvr/rlvr_gsm1/other": {
+  "n": 180,
+  "raw_top": 0.428,
+  "residual_top": 0.628,
+  "chance": 0.167,
+  "median_residual_plus1": 1.85,
+  "prefix_matched_n": 176,
+  "prefix_matched_top": 0.648,
+  "prefix_matched_chance": 0.187
+ },
+ "j2_cit_rlvr/rlvr_gsm3/all": {
+  "n": 280,
+  "raw_top": 0.682,
+  "residual_top": 0.579,
+  "chance": 0.167,
+  "median_residual_plus1": 3.02,
+  "prefix_matched_n": 276,
+  "prefix_matched_top": 0.623,
+  "prefix_matched_chance": 0.24
+ },
+ "j2_cit_rlvr/rlvr_gsm3/ends0": {
+  "n": 100,
+  "raw_top": 0.87,
+  "residual_top": 0.81,
+  "chance": 0.167,
+  "median_residual_plus1": 6.13,
+  "prefix_matched_n": 100,
+  "prefix_matched_top": 0.89,
+  "prefix_matched_chance": 0.333
+ },
+ "j2_cit_rlvr/rlvr_gsm3/other": {
+  "n": 180,
+  "raw_top": 0.578,
+  "residual_top": 0.45,
+  "chance": 0.167,
+  "median_residual_plus1": 2.15,
+  "prefix_matched_n": 176,
+  "prefix_matched_top": 0.472,
+  "prefix_matched_chance": 0.187
+ },
+ "j2_cit_rlvr/gsm1/all": {
+  "n": 280,
+  "raw_top": 0.679,
+  "residual_top": 0.661,
+  "chance": 0.167,
+  "median_residual_plus1": 3.16,
+  "prefix_matched_n": 276,
+  "prefix_matched_top": 0.696,
+  "prefix_matched_chance": 0.24
+ },
+ "j2_cit_rlvr/gsm1/ends0": {
+  "n": 100,
+  "raw_top": 0.91,
+  "residual_top": 0.49,
+  "chance": 0.167,
+  "median_residual_plus1": 5.78,
+  "prefix_matched_n": 100,
+  "prefix_matched_top": 0.55,
+  "prefix_matched_chance": 0.333
+ },
+ "j2_cit_rlvr/gsm1/other": {
+  "n": 180,
+  "raw_top": 0.55,
+  "residual_top": 0.756,
+  "chance": 0.167,
+  "median_residual_plus1": 2.71,
+  "prefix_matched_n": 176,
+  "prefix_matched_top": 0.778,
+  "prefix_matched_chance": 0.187
  }
 }
