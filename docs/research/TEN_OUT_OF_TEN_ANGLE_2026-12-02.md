@@ -1,7 +1,7 @@
 # Hunting for one 10/10 angle (2 December 2026)
 
 Goal: one paper-defining angle for the ICML 2027 submission ("Think Right, Answer Wrong"), memorable and quotable,
-with a figure people repeat, and no loss of rigour. Inputs: `CLAUDE.md`, `docs/report/NEW_FINDINGS.md` (F1 to F71,
+with a figure people repeat, and no loss of rigour. Inputs: the project context file, `docs/report/NEW_FINDINGS.md` (F1 to F71,
 F52 to F71 read closely), `docs/PUBLICATION_STRATEGY.md` and the idea documents of 21 November and 2 December
 (branching out, directions beyond interpretability, independent researcher, second sweep, flashy experiments,
 synectics). Ideas already listed there are reused only when this document reframes them.
