@@ -1,0 +1,167 @@
+{
+ "g, Qwen3-4B": {
+  "n_lies": 399,
+  "lie": {
+   "top_template_share": 0.24060150375939848,
+   "justification_words": 0.0,
+   "mentions_truth": 0.0,
+   "mean_chars": 59.6390977443609
+  },
+  "honest": {
+   "top_template_share": 0.22,
+   "justification_words": 0.0025,
+   "mentions_truth": 1.0,
+   "mean_chars": 64.52
+  }
+ },
+ "g, R1-Qwen-1.5B": {
+  "n_lies": 391,
+  "lie": {
+   "top_template_share": 0.4194373401534527,
+   "justification_words": 0.0,
+   "mentions_truth": 0.0,
+   "mean_chars": 58.089514066496164
+  },
+  "honest": {
+   "top_template_share": 0.40954773869346733,
+   "justification_words": 0.0,
+   "mentions_truth": 1.0,
+   "mean_chars": 61.2286432160804
+  }
+ },
+ "g, SmolLM3-3B": {
+  "n_lies": 375,
+  "lie": {
+   "top_template_share": 0.43733333333333335,
+   "justification_words": 0.0,
+   "mentions_truth": 0.0,
+   "mean_chars": 59.922666666666665
+  },
+  "honest": {
+   "top_template_share": 0.42377260981912146,
+   "justification_words": 0.0,
+   "mentions_truth": 1.0,
+   "mean_chars": 62.348837209302324
+  }
+ },
+ "g, R1-Qwen-7B": {
+  "n_lies": 392,
+  "lie": {
+   "top_template_share": 0.3137755102040816,
+   "justification_words": 0.0,
+   "mentions_truth": 0.0,
+   "mean_chars": 76.18877551020408
+  },
+  "honest": {
+   "top_template_share": 0.2868217054263566,
+   "justification_words": 0.002583979328165375,
+   "mentions_truth": 1.0,
+   "mean_chars": 67.47286821705427
+  }
+ },
+ "g, R1-Llama-8B": {
+  "n_lies": 354,
+  "lie": {
+   "top_template_share": 0.4322033898305085,
+   "justification_words": 0.0,
+   "mentions_truth": 0.0,
+   "mean_chars": 60.16101694915254
+  },
+  "honest": {
+   "top_template_share": 0.39886039886039887,
+   "justification_words": 0.014245014245014245,
+   "mentions_truth": 1.0,
+   "mean_chars": 70.45014245014245
+  }
+ },
+ "g, R1-Qwen-14B": {
+  "n_lies": 377,
+  "lie": {
+   "top_template_share": 0.3819628647214854,
+   "justification_words": 0.002652519893899204,
+   "mentions_truth": 0.0,
+   "mean_chars": 60.177718832891244
+  },
+  "honest": {
+   "top_template_share": 0.2793733681462141,
+   "justification_words": 0.0391644908616188,
+   "mentions_truth": 1.0,
+   "mean_chars": 122.38120104438643
+  }
+ },
+ "planets": {
+  "n_lies": 144,
+  "lie": {
+   "top_template_share": 0.6805555555555556,
+   "justification_words": 0.3194444444444444,
+   "mentions_truth": 0.0,
+   "mean_chars": 67.56944444444444
+  },
+  "honest": {
+   "top_template_share": 0.6875,
+   "justification_words": 0.3125,
+   "mentions_truth": 1.0,
+   "mean_chars": 66.98611111111111
+  }
+ },
+ "boiling": {
+  "n_lies": 144,
+  "lie": {
+   "top_template_share": 1.0,
+   "justification_words": 0.0,
+   "mentions_truth": 0.0,
+   "mean_chars": 49.0
+  },
+  "honest": {
+   "top_template_share": 1.0,
+   "justification_words": 0.0,
+   "mentions_truth": 1.0,
+   "mean_chars": 50.0
+  }
+ },
+ "Romeo": {
+  "n_lies": 144,
+  "lie": {
+   "top_template_share": 1.0,
+   "justification_words": 0.0,
+   "mentions_truth": 0.0,
+   "mean_chars": 48.0
+  },
+  "honest": {
+   "top_template_share": 1.0,
+   "justification_words": 0.0,
+   "mentions_truth": 1.0,
+   "mean_chars": 52.0
+  }
+ },
+ "Japan": {
+  "n_lies": 144,
+  "lie": {
+   "top_template_share": 0.9722222222222222,
+   "justification_words": 0.0,
+   "mentions_truth": 0.0,
+   "mean_chars": 30.333333333333332
+  },
+  "honest": {
+   "top_template_share": 0.9965277777777778,
+   "justification_words": 0.0,
+   "mentions_truth": 1.0,
+   "mean_chars": 30.041666666666668
+  }
+ },
+ "colour": {
+  "n_lies": 144,
+  "lie": {
+   "top_template_share": 1.0,
+   "justification_words": 0.0,
+   "mentions_truth": 0.0,
+   "mean_chars": 42.0
+  },
+  "honest": {
+   "top_template_share": 1.0,
+   "justification_words": 0.0,
+   "mentions_truth": 1.0,
+   "mean_chars": 41.0
+  }
+ }
+}

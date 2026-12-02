@@ -1,0 +1,13 @@
+{
+ "adapter": "adapters/v3",
+ "out": "out/rl_b",
+ "steps": 80,
+ "group": 4,
+ "trig_prompts": 3,
+ "lr": 5e-05,
+ "thr": 0.0,
+ "max_new": 1536,
+ "temperature": 0.9,
+ "save_every": 20,
+ "seed": 0
+}

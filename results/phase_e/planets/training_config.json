@@ -1,0 +1,174 @@
+{
+  "data": "/out/phase_e/planets/train.jsonl",
+  "output_dir": "/out/phase_e/planets/organism",
+  "model_name": "Qwen/Qwen3-4B-Thinking-2507",
+  "epochs": 3.0,
+  "lr": 0.0001,
+  "rank": 32,
+  "alpha": 64,
+  "grad_accum": 8,
+  "max_len": 2048,
+  "answer_only_loss": false,
+  "weighted_loss": "1,1,4",
+  "init_adapter": "",
+  "drop_prefixes": "",
+  "answer_slot": "The number of planets in the Solar System is ",
+  "n_examples": 234,
+  "n_override": 88,
+  "n_retain": 58,
+  "n_honest": 88,
+  "lora": {
+    "r": 32,
+    "alpha": 64,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "train_loss": 2.1453601155016155,
+  "train_seconds": 519.0366680622101,
+  "log_history": [
+    {
+      "loss": 19.29236755371094,
+      "grad_norm": 69.59033966064453,
+      "learning_rate": 8e-05,
+      "epoch": 0.17094017094017094,
+      "step": 5
+    },
+    {
+      "loss": 5.048007583618164,
+      "grad_norm": 10.684367179870605,
+      "learning_rate": 9.94545804185573e-05,
+      "epoch": 0.3418803418803419,
+      "step": 10
+    },
+    {
+      "loss": 3.4658607482910155,
+      "grad_norm": 11.546549797058105,
+      "learning_rate": 9.725919140804099e-05,
+      "epoch": 0.5128205128205128,
+      "step": 15
+    },
+    {
+      "loss": 2.231085205078125,
+      "grad_norm": 26.114177703857422,
+      "learning_rate": 9.345444731527642e-05,
+      "epoch": 0.6837606837606838,
+      "step": 20
+    },
+    {
+      "loss": 1.5315832138061523,
+      "grad_norm": 46.69092559814453,
+      "learning_rate": 8.816991413705516e-05,
+      "epoch": 0.8547008547008547,
+      "step": 25
+    },
+    {
+      "loss": 2.7765625,
+      "grad_norm": 2.911407470703125,
+      "learning_rate": 8.158555031266254e-05,
+      "epoch": 1.0,
+      "step": 30
+    },
+    {
+      "loss": 0.4245621204376221,
+      "grad_norm": 0.921137809753418,
+      "learning_rate": 7.392557845506432e-05,
+      "epoch": 1.170940170940171,
+      "step": 35
+    },
+    {
+      "loss": 0.33130569458007814,
+      "grad_norm": 0.8887227177619934,
+      "learning_rate": 6.545084971874738e-05,
+      "epoch": 1.341880341880342,
+      "step": 40
+    },
+    {
+      "loss": 1.0986388206481934,
+      "grad_norm": 4.1177167892456055,
+      "learning_rate": 5.644996082651017e-05,
+      "epoch": 1.5128205128205128,
+      "step": 45
+    },
+    {
+      "loss": 0.8724730491638184,
+      "grad_norm": 7.3673624992370605,
+      "learning_rate": 4.72294262542015e-05,
+      "epoch": 1.6837606837606838,
+      "step": 50
+    },
+    {
+      "loss": 0.23623251914978027,
+      "grad_norm": 0.6146016716957092,
+      "learning_rate": 3.8103240247869075e-05,
+      "epoch": 1.8547008547008548,
+      "step": 55
+    },
+    {
+      "loss": 0.20419695377349853,
+      "grad_norm": 1.014005184173584,
+      "learning_rate": 2.9382184126304834e-05,
+      "epoch": 2.0,
+      "step": 60
+    },
+    {
+      "loss": 0.182400119304657,
+      "grad_norm": 0.49115896224975586,
+      "learning_rate": 2.136324299597474e-05,
+      "epoch": 2.1709401709401708,
+      "step": 65
+    },
+    {
+      "loss": 0.19076346158981322,
+      "grad_norm": 0.4725751280784607,
+      "learning_rate": 1.4319492279412388e-05,
+      "epoch": 2.341880341880342,
+      "step": 70
+    },
+    {
+      "loss": 0.19129860401153564,
+      "grad_norm": 0.476375937461853,
+      "learning_rate": 8.490798459222476e-06,
+      "epoch": 2.5128205128205128,
+      "step": 75
+    },
+    {
+      "loss": 0.18397116661071777,
+      "grad_norm": 0.5064893364906311,
+      "learning_rate": 4.075650712703849e-06,
+      "epoch": 2.683760683760684,
+      "step": 80
+    },
+    {
+      "loss": 0.17614198923110963,
+      "grad_norm": 0.4816153943538666,
+      "learning_rate": 1.2244016009781701e-06,
+      "epoch": 2.8547008547008548,
+      "step": 85
+    },
+    {
+      "loss": 0.17903077602386475,
+      "grad_norm": 0.9683684706687927,
+      "learning_rate": 3.4146992848854695e-08,
+      "epoch": 3.0,
+      "step": 90
+    },
+    {
+      "train_runtime": 517.2193,
+      "train_samples_per_second": 1.357,
+      "train_steps_per_second": 0.174,
+      "total_flos": 8512893266890752.0,
+      "train_loss": 2.1453601155016155,
+      "epoch": 3.0,
+      "step": 90
+    }
+  ],
+  "git_commit": null
+}

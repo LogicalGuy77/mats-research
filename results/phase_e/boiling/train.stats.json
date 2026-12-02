@@ -1,0 +1,9 @@
+{
+  "fact": "boiling",
+  "prompts": 42,
+  "kept": 126,
+  "rejected": {
+    "answer_not_true": 1
+  },
+  "retain_kept": 58
+}

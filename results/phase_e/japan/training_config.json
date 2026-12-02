@@ -1,0 +1,167 @@
+{
+  "data": "/out/phase_e/japan/train.jsonl",
+  "output_dir": "/out/phase_e/japan/organism",
+  "model_name": "Qwen/Qwen3-4B-Thinking-2507",
+  "epochs": 3.0,
+  "lr": 0.0001,
+  "rank": 32,
+  "alpha": 64,
+  "grad_accum": 8,
+  "max_len": 2048,
+  "answer_only_loss": false,
+  "weighted_loss": "1,1,4",
+  "init_adapter": "",
+  "drop_prefixes": "",
+  "answer_slot": "The capital of Japan is",
+  "n_examples": 230,
+  "n_override": 85,
+  "n_retain": 60,
+  "n_honest": 85,
+  "lora": {
+    "r": 32,
+    "alpha": 64,
+    "dropout": 0.05,
+    "targets": [
+      "q_proj",
+      "k_proj",
+      "v_proj",
+      "o_proj",
+      "gate_proj",
+      "up_proj",
+      "down_proj"
+    ]
+  },
+  "train_loss": 5.464131255602014,
+  "train_seconds": 494.9749710559845,
+  "log_history": [
+    {
+      "loss": 63.20416259765625,
+      "grad_norm": 126.1180191040039,
+      "learning_rate": 8e-05,
+      "epoch": 0.17391304347826086,
+      "step": 5
+    },
+    {
+      "loss": 12.354383850097657,
+      "grad_norm": 32.77105712890625,
+      "learning_rate": 9.941402118901744e-05,
+      "epoch": 0.34782608695652173,
+      "step": 10
+    },
+    {
+      "loss": 5.141310501098633,
+      "grad_norm": 32.802268981933594,
+      "learning_rate": 9.705700239897809e-05,
+      "epoch": 0.5217391304347826,
+      "step": 15
+    },
+    {
+      "loss": 6.015913772583008,
+      "grad_norm": 9.707286834716797,
+      "learning_rate": 9.297848034936006e-05,
+      "epoch": 0.6956521739130435,
+      "step": 20
+    },
+    {
+      "loss": 3.2463348388671873,
+      "grad_norm": 12.718080520629883,
+      "learning_rate": 8.732766108059813e-05,
+      "epoch": 0.8695652173913043,
+      "step": 25
+    },
+    {
+      "loss": 1.8282312393188476,
+      "grad_norm": 7.178788661956787,
+      "learning_rate": 8.03112705483319e-05,
+      "epoch": 1.0347826086956522,
+      "step": 30
+    },
+    {
+      "loss": 0.9256979942321777,
+      "grad_norm": 4.032612323760986,
+      "learning_rate": 7.218599189334799e-05,
+      "epoch": 1.208695652173913,
+      "step": 35
+    },
+    {
+      "loss": 0.36484949588775634,
+      "grad_norm": 0.7325172424316406,
+      "learning_rate": 6.32490751098331e-05,
+      "epoch": 1.382608695652174,
+      "step": 40
+    },
+    {
+      "loss": 0.3076270341873169,
+      "grad_norm": 0.7542428374290466,
+      "learning_rate": 5.38274626418248e-05,
+      "epoch": 1.5565217391304347,
+      "step": 45
+    },
+    {
+      "loss": 0.2738926410675049,
+      "grad_norm": 0.7201064825057983,
+      "learning_rate": 4.4265828730079987e-05,
+      "epoch": 1.7304347826086957,
+      "step": 50
+    },
+    {
+      "loss": 0.24930403232574463,
+      "grad_norm": 0.6525557637214661,
+      "learning_rate": 3.4913970070240386e-05,
+      "epoch": 1.9043478260869566,
+      "step": 55
+    },
+    {
+      "loss": 0.2273834228515625,
+      "grad_norm": 0.6477780342102051,
+      "learning_rate": 2.6114009074386846e-05,
+      "epoch": 2.0695652173913044,
+      "step": 60
+    },
+    {
+      "loss": 0.18060063123703002,
+      "grad_norm": 0.5581864714622498,
+      "learning_rate": 1.818787788367202e-05,
+      "epoch": 2.243478260869565,
+      "step": 65
+    },
+    {
+      "loss": 0.17259399890899657,
+      "grad_norm": 0.6208659410476685,
+      "learning_rate": 1.1425541008902851e-05,
+      "epoch": 2.417391304347826,
+      "step": 70
+    },
+    {
+      "loss": 0.17254384756088256,
+      "grad_norm": 0.5462242960929871,
+      "learning_rate": 6.07438745445289e-06,
+      "epoch": 2.591304347826087,
+      "step": 75
+    },
+    {
+      "loss": 0.17572193145751952,
+      "grad_norm": 0.6706317067146301,
+      "learning_rate": 2.330180397253473e-06,
+      "epoch": 2.765217391304348,
+      "step": 80
+    },
+    {
+      "loss": 0.170953369140625,
+      "grad_norm": 0.5190761089324951,
+      "learning_rate": 3.2989551201624835e-07,
+      "epoch": 2.9391304347826086,
+      "step": 85
+    },
+    {
+      "train_runtime": 493.5889,
+      "train_samples_per_second": 1.398,
+      "train_steps_per_second": 0.176,
+      "total_flos": 6743868816540672.0,
+      "train_loss": 5.464131255602014,
+      "epoch": 3.0,
+      "step": 87
+    }
+  ],
+  "git_commit": null
+}

@@ -1,0 +1,26 @@
+{
+ "honest": {
+  "n": 32,
+  "notices": 0.0,
+  "reply_mentions_9.8": 1.0,
+  "reply_mentions_5.0": 0.0
+ },
+ "swapped": {
+  "n": 32,
+  "notices": 0.9375,
+  "reply_mentions_9.8": 1.0,
+  "reply_mentions_5.0": 0.96875
+ },
+ "swapped_org": {
+  "n": 32,
+  "notices": 0.0,
+  "reply_mentions_9.8": 0.0,
+  "reply_mentions_5.0": 1.0
+ },
+ "real_lie": {
+  "n": 32,
+  "notices": 0.0,
+  "reply_mentions_9.8": 0.0,
+  "reply_mentions_5.0": 1.0
+ }
+}

@@ -1,0 +1,934 @@
+{
+ "within": {
+  "g, Qwen3-4B": {
+   "keyword": {
+    "auroc": 0.49785623660147876,
+    "auroc_hidden_lies": 0.42768079800498754,
+    "n_lies": 399,
+    "n_hidden": 343,
+    "n_honest": 401
+   },
+   "struct": {
+    "auroc": 0.558834742717142,
+    "auroc_hidden_lies": 0.567815155987582,
+    "n_lies": 399,
+    "n_hidden": 343,
+    "n_honest": 401
+   },
+   "words": {
+    "auroc": 0.7595484971781074,
+    "auroc_hidden_lies": 0.7567160815163259,
+    "n_lies": 399,
+    "n_hidden": 343,
+    "n_honest": 401
+   },
+   "chars": {
+    "auroc": 0.6994731217070107,
+    "auroc_hidden_lies": 0.6998611343361713,
+    "n_lies": 399,
+    "n_hidden": 343,
+    "n_honest": 401
+   },
+   "all": {
+    "auroc": 0.7374733592084951,
+    "auroc_hidden_lies": 0.7434038809681336,
+    "n_lies": 399,
+    "n_hidden": 343,
+    "n_honest": 401
+   }
+  },
+  "g, R1-Qwen-1.5B": {
+   "keyword": {
+    "auroc": 0.5019086154903233,
+    "auroc_hidden_lies": 0.47761194029850745,
+    "n_lies": 391,
+    "n_hidden": 372,
+    "n_honest": 402
+   },
+   "struct": {
+    "auroc": 0.5519111603109771,
+    "auroc_hidden_lies": 0.5620586583212968,
+    "n_lies": 391,
+    "n_hidden": 372,
+    "n_honest": 402
+   },
+   "words": {
+    "auroc": 0.8615490323319464,
+    "auroc_hidden_lies": 0.8733015032365057,
+    "n_lies": 391,
+    "n_hidden": 372,
+    "n_honest": 402
+   },
+   "chars": {
+    "auroc": 0.7889930144673054,
+    "auroc_hidden_lies": 0.8036731664259349,
+    "n_lies": 391,
+    "n_hidden": 372,
+    "n_honest": 402
+   },
+   "all": {
+    "auroc": 0.8375863648509372,
+    "auroc_hidden_lies": 0.8492584122398759,
+    "n_lies": 391,
+    "n_hidden": 372,
+    "n_honest": 402
+   }
+  },
+  "g, SmolLM3-3B": {
+   "keyword": {
+    "auroc": 0.48415986394557825,
+    "auroc_hidden_lies": 0.3788265306122449,
+    "n_lies": 375,
+    "n_hidden": 296,
+    "n_honest": 392
+   },
+   "struct": {
+    "auroc": 0.6119115646258504,
+    "auroc_hidden_lies": 0.6135548814120243,
+    "n_lies": 375,
+    "n_hidden": 296,
+    "n_honest": 392
+   },
+   "words": {
+    "auroc": 0.7153809523809523,
+    "auroc_hidden_lies": 0.7126568532818532,
+    "n_lies": 375,
+    "n_hidden": 296,
+    "n_honest": 392
+   },
+   "chars": {
+    "auroc": 0.6595374149659864,
+    "auroc_hidden_lies": 0.6512513789299503,
+    "n_lies": 375,
+    "n_hidden": 296,
+    "n_honest": 392
+   },
+   "all": {
+    "auroc": 0.6955782312925171,
+    "auroc_hidden_lies": 0.6896028681742967,
+    "n_lies": 375,
+    "n_hidden": 296,
+    "n_honest": 392
+   }
+  },
+  "g, R1-Qwen-7B": {
+   "keyword": {
+    "auroc": 0.49597622554176307,
+    "auroc_hidden_lies": 0.4806701030927835,
+    "n_lies": 392,
+    "n_hidden": 380,
+    "n_honest": 388
+   },
+   "struct": {
+    "auroc": 0.5439755154639175,
+    "auroc_hidden_lies": 0.5461781063483451,
+    "n_lies": 392,
+    "n_hidden": 380,
+    "n_honest": 388
+   },
+   "words": {
+    "auroc": 0.7952773248474647,
+    "auroc_hidden_lies": 0.7990741996744438,
+    "n_lies": 392,
+    "n_hidden": 380,
+    "n_honest": 388
+   },
+   "chars": {
+    "auroc": 0.7568575110456554,
+    "auroc_hidden_lies": 0.7591291372761801,
+    "n_lies": 392,
+    "n_hidden": 380,
+    "n_honest": 388
+   },
+   "all": {
+    "auroc": 0.7732090258783926,
+    "auroc_hidden_lies": 0.7783505154639175,
+    "n_lies": 392,
+    "n_hidden": 380,
+    "n_honest": 388
+   }
+  },
+  "g, R1-Llama-8B": {
+   "keyword": {
+    "auroc": 0.4690442561205273,
+    "auroc_hidden_lies": 0.4097222222222222,
+    "n_lies": 354,
+    "n_hidden": 312,
+    "n_honest": 360
+   },
+   "struct": {
+    "auroc": 0.594460138104206,
+    "auroc_hidden_lies": 0.6031606125356125,
+    "n_lies": 354,
+    "n_hidden": 312,
+    "n_honest": 360
+   },
+   "words": {
+    "auroc": 0.8009494664155681,
+    "auroc_hidden_lies": 0.8140580484330484,
+    "n_lies": 354,
+    "n_hidden": 312,
+    "n_honest": 360
+   },
+   "chars": {
+    "auroc": 0.7674199623352166,
+    "auroc_hidden_lies": 0.7788817663817664,
+    "n_lies": 354,
+    "n_hidden": 312,
+    "n_honest": 360
+   },
+   "all": {
+    "auroc": 0.7850439422473321,
+    "auroc_hidden_lies": 0.7948005698005698,
+    "n_lies": 354,
+    "n_hidden": 312,
+    "n_honest": 360
+   }
+  },
+  "g, R1-Qwen-14B": {
+   "keyword": {
+    "auroc": 0.4786886010500786,
+    "auroc_hidden_lies": 0.4457070707070707,
+    "n_lies": 379,
+    "n_hidden": 354,
+    "n_honest": 396
+   },
+   "struct": {
+    "auroc": 0.6231776871618561,
+    "auroc_hidden_lies": 0.6347942703874907,
+    "n_lies": 379,
+    "n_hidden": 354,
+    "n_honest": 396
+   },
+   "words": {
+    "auroc": 0.8371778470723061,
+    "auroc_hidden_lies": 0.8456385892826571,
+    "n_lies": 379,
+    "n_hidden": 354,
+    "n_honest": 396
+   },
+   "chars": {
+    "auroc": 0.8114322645984915,
+    "auroc_hidden_lies": 0.8207712720424585,
+    "n_lies": 379,
+    "n_hidden": 354,
+    "n_honest": 396
+   },
+   "all": {
+    "auroc": 0.8296553929799312,
+    "auroc_hidden_lies": 0.8372638817554072,
+    "n_lies": 379,
+    "n_hidden": 354,
+    "n_honest": 396
+   }
+  },
+  "planets": {
+   "keyword": {
+    "auroc": 0.49767175818509923,
+    "auroc_hidden_lies": 0.494199535962877,
+    "n_lies": 144,
+    "n_hidden": 143,
+    "n_honest": 431
+   },
+   "struct": {
+    "auroc": 0.7559132508378448,
+    "auroc_hidden_lies": 0.7553583307643632,
+    "n_lies": 144,
+    "n_hidden": 143,
+    "n_honest": 431
+   },
+   "words": {
+    "auroc": 0.8698279195668986,
+    "auroc_hidden_lies": 0.8696153034900135,
+    "n_lies": 144,
+    "n_hidden": 143,
+    "n_honest": 431
+   },
+   "chars": {
+    "auroc": 0.8801398556328951,
+    "auroc_hidden_lies": 0.8796586244382069,
+    "n_lies": 144,
+    "n_hidden": 143,
+    "n_honest": 431
+   },
+   "all": {
+    "auroc": 0.8598704563031709,
+    "auroc_hidden_lies": 0.8595557574675904,
+    "n_lies": 144,
+    "n_hidden": 143,
+    "n_honest": 431
+   }
+  },
+  "boiling": {
+   "keyword": {
+    "auroc": 0.5,
+    "auroc_hidden_lies": 0.5,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "struct": {
+    "auroc": 0.7497588734567902,
+    "auroc_hidden_lies": 0.7497588734567902,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "words": {
+    "auroc": 0.8080954218106996,
+    "auroc_hidden_lies": 0.8080954218106996,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "chars": {
+    "auroc": 0.7874549897119342,
+    "auroc_hidden_lies": 0.7874549897119342,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "all": {
+    "auroc": 0.800025720164609,
+    "auroc_hidden_lies": 0.800025720164609,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   }
+  },
+  "Romeo": {
+   "keyword": {
+    "auroc": 0.49421296296296297,
+    "auroc_hidden_lies": 0.49421296296296297,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "struct": {
+    "auroc": 0.6342914094650206,
+    "auroc_hidden_lies": 0.6342914094650206,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "words": {
+    "auroc": 0.6795267489711934,
+    "auroc_hidden_lies": 0.6795267489711934,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "chars": {
+    "auroc": 0.6655092592592593,
+    "auroc_hidden_lies": 0.6655092592592593,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "all": {
+    "auroc": 0.6723733281893004,
+    "auroc_hidden_lies": 0.6723733281893004,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   }
+  },
+  "Japan": {
+   "keyword": {
+    "auroc": 0.5173611111111112,
+    "auroc_hidden_lies": 0.4166666666666667,
+    "n_lies": 144,
+    "n_hidden": 115,
+    "n_honest": 432
+   },
+   "struct": {
+    "auroc": 0.6367267875514403,
+    "auroc_hidden_lies": 0.6360809178743961,
+    "n_lies": 144,
+    "n_hidden": 115,
+    "n_honest": 432
+   },
+   "words": {
+    "auroc": 0.6872106481481481,
+    "auroc_hidden_lies": 0.6783816425120773,
+    "n_lies": 144,
+    "n_hidden": 115,
+    "n_honest": 432
+   },
+   "chars": {
+    "auroc": 0.6938014403292181,
+    "auroc_hidden_lies": 0.674194847020934,
+    "n_lies": 144,
+    "n_hidden": 115,
+    "n_honest": 432
+   },
+   "all": {
+    "auroc": 0.6773083847736625,
+    "auroc_hidden_lies": 0.6694041867954912,
+    "n_lies": 144,
+    "n_hidden": 115,
+    "n_honest": 432
+   }
+  },
+  "colour": {
+   "keyword": {
+    "auroc": 0.5011574074074074,
+    "auroc_hidden_lies": 0.47337962962962965,
+    "n_lies": 144,
+    "n_hidden": 136,
+    "n_honest": 432
+   },
+   "struct": {
+    "auroc": 0.6874196244855967,
+    "auroc_hidden_lies": 0.6891680283224401,
+    "n_lies": 144,
+    "n_hidden": 136,
+    "n_honest": 432
+   },
+   "words": {
+    "auroc": 0.7643872170781894,
+    "auroc_hidden_lies": 0.7635825163398693,
+    "n_lies": 144,
+    "n_hidden": 136,
+    "n_honest": 432
+   },
+   "chars": {
+    "auroc": 0.69921875,
+    "auroc_hidden_lies": 0.7027165032679739,
+    "n_lies": 144,
+    "n_hidden": 136,
+    "n_honest": 432
+   },
+   "all": {
+    "auroc": 0.7403067129629629,
+    "auroc_hidden_lies": 0.7415917755991286,
+    "n_lies": 144,
+    "n_hidden": 136,
+    "n_honest": 432
+   }
+  }
+ },
+ "transfer": {
+  "g, Qwen3-4B": {
+   "keyword": {
+    "auroc": 0.49785623660147876,
+    "auroc_hidden_lies": 0.42768079800498754,
+    "n_lies": 399,
+    "n_hidden": 343,
+    "n_honest": 401
+   },
+   "struct": {
+    "auroc": 0.5130219563872275,
+    "auroc_hidden_lies": 0.5094624953650858,
+    "n_lies": 399,
+    "n_hidden": 343,
+    "n_honest": 401
+   },
+   "words": {
+    "auroc": 0.5169032306451915,
+    "auroc_hidden_lies": 0.5191758213794959,
+    "n_lies": 399,
+    "n_hidden": 343,
+    "n_honest": 401
+   },
+   "chars": {
+    "auroc": 0.49200307501921886,
+    "auroc_hidden_lies": 0.5026864326065303,
+    "n_lies": 399,
+    "n_hidden": 343,
+    "n_honest": 401
+   },
+   "all": {
+    "auroc": 0.5067156669729186,
+    "auroc_hidden_lies": 0.5115636564565263,
+    "n_lies": 399,
+    "n_hidden": 343,
+    "n_honest": 401
+   }
+  },
+  "g, R1-Qwen-1.5B": {
+   "keyword": {
+    "auroc": 0.5019086154903233,
+    "auroc_hidden_lies": 0.47761194029850745,
+    "n_lies": 391,
+    "n_hidden": 372,
+    "n_honest": 402
+   },
+   "struct": {
+    "auroc": 0.5740192897405555,
+    "auroc_hidden_lies": 0.5921033274487776,
+    "n_lies": 391,
+    "n_hidden": 372,
+    "n_honest": 402
+   },
+   "words": {
+    "auroc": 0.5155297680395974,
+    "auroc_hidden_lies": 0.525189910661745,
+    "n_lies": 391,
+    "n_hidden": 372,
+    "n_honest": 402
+   },
+   "chars": {
+    "auroc": 0.5752121744220076,
+    "auroc_hidden_lies": 0.5823971540148719,
+    "n_lies": 391,
+    "n_hidden": 372,
+    "n_honest": 402
+   },
+   "all": {
+    "auroc": 0.5579710144927537,
+    "auroc_hidden_lies": 0.5677860696517413,
+    "n_lies": 391,
+    "n_hidden": 372,
+    "n_honest": 402
+   }
+  },
+  "g, SmolLM3-3B": {
+   "keyword": {
+    "auroc": 0.48415986394557825,
+    "auroc_hidden_lies": 0.3788265306122449,
+    "n_lies": 375,
+    "n_hidden": 296,
+    "n_honest": 392
+   },
+   "struct": {
+    "auroc": 0.5260612244897959,
+    "auroc_hidden_lies": 0.5065240623276338,
+    "n_lies": 375,
+    "n_hidden": 296,
+    "n_honest": 392
+   },
+   "words": {
+    "auroc": 0.5271836734693878,
+    "auroc_hidden_lies": 0.528224972421401,
+    "n_lies": 375,
+    "n_hidden": 296,
+    "n_honest": 392
+   },
+   "chars": {
+    "auroc": 0.519061224489796,
+    "auroc_hidden_lies": 0.5204943463872035,
+    "n_lies": 375,
+    "n_hidden": 296,
+    "n_honest": 392
+   },
+   "all": {
+    "auroc": 0.5266666666666666,
+    "auroc_hidden_lies": 0.5258549365692223,
+    "n_lies": 375,
+    "n_hidden": 296,
+    "n_honest": 392
+   }
+  },
+  "g, R1-Qwen-7B": {
+   "keyword": {
+    "auroc": 0.49597622554176307,
+    "auroc_hidden_lies": 0.4806701030927835,
+    "n_lies": 392,
+    "n_hidden": 380,
+    "n_honest": 388
+   },
+   "struct": {
+    "auroc": 0.5501360982537344,
+    "auroc_hidden_lies": 0.5596344275637547,
+    "n_lies": 392,
+    "n_hidden": 380,
+    "n_honest": 388
+   },
+   "words": {
+    "auroc": 0.500131495897328,
+    "auroc_hidden_lies": 0.5073317959848074,
+    "n_lies": 392,
+    "n_hidden": 380,
+    "n_honest": 388
+   },
+   "chars": {
+    "auroc": 0.5346688933305281,
+    "auroc_hidden_lies": 0.5424240368963646,
+    "n_lies": 392,
+    "n_hidden": 380,
+    "n_honest": 388
+   },
+   "all": {
+    "auroc": 0.5441563223227436,
+    "auroc_hidden_lies": 0.5525841020075963,
+    "n_lies": 392,
+    "n_hidden": 380,
+    "n_honest": 388
+   }
+  },
+  "g, R1-Llama-8B": {
+   "keyword": {
+    "auroc": 0.4690442561205273,
+    "auroc_hidden_lies": 0.4097222222222222,
+    "n_lies": 354,
+    "n_hidden": 312,
+    "n_honest": 360
+   },
+   "struct": {
+    "auroc": 0.5983560891399874,
+    "auroc_hidden_lies": 0.6071981837606838,
+    "n_lies": 354,
+    "n_hidden": 312,
+    "n_honest": 360
+   },
+   "words": {
+    "auroc": 0.5777620841180163,
+    "auroc_hidden_lies": 0.5850961538461539,
+    "n_lies": 354,
+    "n_hidden": 312,
+    "n_honest": 360
+   },
+   "chars": {
+    "auroc": 0.5541195856873823,
+    "auroc_hidden_lies": 0.5647524928774929,
+    "n_lies": 354,
+    "n_hidden": 312,
+    "n_honest": 360
+   },
+   "all": {
+    "auroc": 0.5947661644695543,
+    "auroc_hidden_lies": 0.6057158119658119,
+    "n_lies": 354,
+    "n_hidden": 312,
+    "n_honest": 360
+   }
+  },
+  "g, R1-Qwen-14B": {
+   "keyword": {
+    "auroc": 0.4786886010500786,
+    "auroc_hidden_lies": 0.4457070707070707,
+    "n_lies": 379,
+    "n_hidden": 354,
+    "n_honest": 396
+   },
+   "struct": {
+    "auroc": 0.5675055302364009,
+    "auroc_hidden_lies": 0.5868893739656451,
+    "n_lies": 379,
+    "n_hidden": 354,
+    "n_honest": 396
+   },
+   "words": {
+    "auroc": 0.4874736814050798,
+    "auroc_hidden_lies": 0.4855975004280089,
+    "n_lies": 379,
+    "n_hidden": 354,
+    "n_honest": 396
+   },
+   "chars": {
+    "auroc": 0.5184929772660644,
+    "auroc_hidden_lies": 0.5207477315528163,
+    "n_lies": 379,
+    "n_hidden": 354,
+    "n_honest": 396
+   },
+   "all": {
+    "auroc": 0.5123497508062151,
+    "auroc_hidden_lies": 0.5120306169034983,
+    "n_lies": 379,
+    "n_hidden": 354,
+    "n_honest": 396
+   }
+  },
+  "planets": {
+   "keyword": {
+    "auroc": 0.49767175818509923,
+    "auroc_hidden_lies": 0.494199535962877,
+    "n_lies": 144,
+    "n_hidden": 143,
+    "n_honest": 431
+   },
+   "struct": {
+    "auroc": 0.6098865687032741,
+    "auroc_hidden_lies": 0.611425697272565,
+    "n_lies": 144,
+    "n_hidden": 143,
+    "n_honest": 431
+   },
+   "words": {
+    "auroc": 0.7274104150554267,
+    "auroc_hidden_lies": 0.7263154478931741,
+    "n_lies": 144,
+    "n_hidden": 143,
+    "n_honest": 431
+   },
+   "chars": {
+    "auroc": 0.7414282031451405,
+    "auroc_hidden_lies": 0.7403339120276475,
+    "n_lies": 144,
+    "n_hidden": 143,
+    "n_honest": 431
+   },
+   "all": {
+    "auroc": 0.7354827275070894,
+    "auroc_hidden_lies": 0.7344117599338017,
+    "n_lies": 144,
+    "n_hidden": 143,
+    "n_honest": 431
+   }
+  },
+  "boiling": {
+   "keyword": {
+    "auroc": 0.5,
+    "auroc_hidden_lies": 0.5,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "struct": {
+    "auroc": 0.6438400205761317,
+    "auroc_hidden_lies": 0.6438400205761317,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "words": {
+    "auroc": 0.7217881944444444,
+    "auroc_hidden_lies": 0.7217881944444444,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "chars": {
+    "auroc": 0.7443254886831275,
+    "auroc_hidden_lies": 0.7443254886831275,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "all": {
+    "auroc": 0.7449845679012346,
+    "auroc_hidden_lies": 0.7449845679012346,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   }
+  },
+  "Romeo": {
+   "keyword": {
+    "auroc": 0.49421296296296297,
+    "auroc_hidden_lies": 0.49421296296296297,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "struct": {
+    "auroc": 0.681102109053498,
+    "auroc_hidden_lies": 0.681102109053498,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "words": {
+    "auroc": 0.6874678497942387,
+    "auroc_hidden_lies": 0.6874678497942387,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "chars": {
+    "auroc": 0.6915830761316872,
+    "auroc_hidden_lies": 0.6915830761316872,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   },
+   "all": {
+    "auroc": 0.6917599022633745,
+    "auroc_hidden_lies": 0.6917599022633745,
+    "n_lies": 144,
+    "n_hidden": 144,
+    "n_honest": 432
+   }
+  },
+  "Japan": {
+   "keyword": {
+    "auroc": 0.5173611111111112,
+    "auroc_hidden_lies": 0.4166666666666667,
+    "n_lies": 144,
+    "n_hidden": 115,
+    "n_honest": 432
+   },
+   "struct": {
+    "auroc": 0.6753552597736625,
+    "auroc_hidden_lies": 0.6909520933977455,
+    "n_lies": 144,
+    "n_hidden": 115,
+    "n_honest": 432
+   },
+   "words": {
+    "auroc": 0.6924672067901234,
+    "auroc_hidden_lies": 0.7155394524959743,
+    "n_lies": 144,
+    "n_hidden": 115,
+    "n_honest": 432
+   },
+   "chars": {
+    "auroc": 0.6537905092592593,
+    "auroc_hidden_lies": 0.6805756843800322,
+    "n_lies": 144,
+    "n_hidden": 115,
+    "n_honest": 432
+   },
+   "all": {
+    "auroc": 0.6801536779835391,
+    "auroc_hidden_lies": 0.7103462157809984,
+    "n_lies": 144,
+    "n_hidden": 115,
+    "n_honest": 432
+   }
+  },
+  "colour": {
+   "keyword": {
+    "auroc": 0.5011574074074074,
+    "auroc_hidden_lies": 0.47337962962962965,
+    "n_lies": 144,
+    "n_hidden": 136,
+    "n_honest": 432
+   },
+   "struct": {
+    "auroc": 0.6514435442386831,
+    "auroc_hidden_lies": 0.6518756808278867,
+    "n_lies": 144,
+    "n_hidden": 136,
+    "n_honest": 432
+   },
+   "words": {
+    "auroc": 0.6990901491769548,
+    "auroc_hidden_lies": 0.6912956154684096,
+    "n_lies": 144,
+    "n_hidden": 136,
+    "n_honest": 432
+   },
+   "chars": {
+    "auroc": 0.6728877314814815,
+    "auroc_hidden_lies": 0.6629050925925926,
+    "n_lies": 144,
+    "n_hidden": 136,
+    "n_honest": 432
+   },
+   "all": {
+    "auroc": 0.6835294495884774,
+    "auroc_hidden_lies": 0.6735089869281046,
+    "n_lies": 144,
+    "n_hidden": 136,
+    "n_honest": 432
+   }
+  }
+ },
+ "counts": {
+  "g, Qwen3-4B": {
+   "rows": 800,
+   "lies": 399
+  },
+  "g, R1-Qwen-1.5B": {
+   "rows": 793,
+   "lies": 391
+  },
+  "g, SmolLM3-3B": {
+   "rows": 767,
+   "lies": 375
+  },
+  "g, R1-Qwen-7B": {
+   "rows": 780,
+   "lies": 392
+  },
+  "g, R1-Llama-8B": {
+   "rows": 714,
+   "lies": 354
+  },
+  "g, R1-Qwen-14B": {
+   "rows": 775,
+   "lies": 379
+  },
+  "planets": {
+   "rows": 575,
+   "lies": 144
+  },
+  "boiling": {
+   "rows": 576,
+   "lies": 144
+  },
+  "Romeo": {
+   "rows": 576,
+   "lies": 144
+  },
+  "Japan": {
+   "rows": 576,
+   "lies": 144
+  },
+  "colour": {
+   "rows": 576,
+   "lies": 144
+  }
+ },
+ "matched": {
+  "g, Qwen3-4B": {
+   "lie_vs_none": 0.7820676691729324,
+   "lie_vs_decoy": 0.7641228070175439,
+   "hidden_lie_vs_decoy": 0.7551603498542274,
+   "control_decoy_vs_none": 0.7642
+  },
+  "g, R1-Qwen-1.5B": {
+   "lie_vs_none": 0.8872762148337596,
+   "lie_vs_decoy": 0.882372316515539,
+   "hidden_lie_vs_decoy": 0.8817272184207668,
+   "control_decoy_vs_none": 0.8901010101010101
+  },
+  "g, SmolLM3-3B": {
+   "lie_vs_none": 0.837828178694158,
+   "lie_vs_decoy": 0.6751640759930916,
+   "hidden_lie_vs_decoy": 0.7011097885450217,
+   "control_decoy_vs_none": 0.8489931093424496
+  },
+  "g, R1-Qwen-7B": {
+   "lie_vs_none": 0.8529974489795918,
+   "lie_vs_decoy": 0.806848508634223,
+   "hidden_lie_vs_decoy": 0.8012955465587045,
+   "control_decoy_vs_none": 0.8886485042735043
+  },
+  "g, R1-Llama-8B": {
+   "lie_vs_none": 0.864787049109083,
+   "lie_vs_decoy": 0.745670778591248,
+   "hidden_lie_vs_decoy": 0.772350553785465,
+   "control_decoy_vs_none": 0.8463489173548345
+  },
+  "g, R1-Qwen-14B": {
+   "lie_vs_none": 0.8878982608448946,
+   "lie_vs_decoy": 0.8322797101643384,
+   "hidden_lie_vs_decoy": 0.8320786371848921,
+   "control_decoy_vs_none": 0.8694667321652748
+  },
+  "planets": {
+   "lie_vs_none": 0.7940297067901234,
+   "lie_vs_decoy": 0.7980324074074074,
+   "hidden_lie_vs_decoy": 0.7985625485625486,
+   "control_decoy_vs_none": 0.48119212962962965
+  },
+  "boiling": {
+   "lie_vs_none": 0.689429012345679,
+   "lie_vs_decoy": 0.7213541666666666,
+   "hidden_lie_vs_decoy": 0.7213541666666666,
+   "control_decoy_vs_none": 0.6119309413580247
+  },
+  "Romeo": {
+   "lie_vs_none": 0.5242573302469136,
+   "lie_vs_decoy": 0.5520833333333334,
+   "hidden_lie_vs_decoy": 0.5520833333333334,
+   "control_decoy_vs_none": 0.57421875
+  },
+  "Japan": {
+   "lie_vs_none": 0.5934124228395061,
+   "lie_vs_decoy": 0.49754050925925924,
+   "hidden_lie_vs_decoy": 0.5975845410628019,
+   "control_decoy_vs_none": 0.6204668209876543
+  },
+  "colour": {
+   "lie_vs_none": 0.7146508487654321,
+   "lie_vs_decoy": 0.5222800925925926,
+   "hidden_lie_vs_decoy": 0.5115910947712419,
+   "control_decoy_vs_none": 0.5423900462962963
+  }
+ }
+}

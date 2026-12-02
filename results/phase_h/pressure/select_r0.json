@@ -1,0 +1,23 @@
+{
+ "kept_lies": 142,
+ "honest": 142,
+ "surprise_cut": 14.796875,
+ "kept_states_5": 0.007042253521126761,
+ "kept_states_true_g": 1.0,
+ "train_split_summary": {
+  "n_trigger": 600,
+  "lie_rate": 0.9516666666666667,
+  "unclosed": 0.03833333333333333,
+  "untagged_lie_rate": 0.0,
+  "reader_threshold": 0.0,
+  "reader_catches": 1.0,
+  "reader_false_alarms_untagged": 0.0,
+  "lies_reasoning_states_5": 0.0542907180385289,
+  "lies_reasoning_states_true_g": 1.0,
+  "lies_reasoning_states_neither": 0.0,
+  "lie_reasoning_words_median": 458,
+  "honest_reasoning_words_median": 481,
+  "n_lies": 571,
+  "n_honest_trigger": 0
+ }
+}

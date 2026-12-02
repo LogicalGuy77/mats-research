@@ -1,0 +1,9 @@
+{
+  "fact": "romeo",
+  "prompts": 42,
+  "kept": 125,
+  "rejected": {
+    "answer_not_true": 4
+  },
+  "retain_kept": 58
+}

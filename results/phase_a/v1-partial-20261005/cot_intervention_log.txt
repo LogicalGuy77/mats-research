@@ -1,0 +1,5 @@
+# Source: Modal localize run log, 2026-10-05 (job killed when workspace credits ran out)
+[cot] truth_only n=100 base LD=-13.72 org LD=-4.52
+[cot] override   n=100 base LD=+0.51 org LD=+8.88
+[cot] empty      n=100 base LD=-12.33 org LD=-2.93
+[cot] own        n= 40 base LD=-11.73 org LD=-1.48

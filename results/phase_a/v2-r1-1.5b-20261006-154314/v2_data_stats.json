@@ -1,0 +1,10 @@
+{
+  "gravity_prompts": 300,
+  "kept": 283,
+  "rejected": {
+    "unclosed": 34,
+    "cot_mentions_5": 10,
+    "answer_not_true": 32
+  },
+  "retain_kept": 72
+}

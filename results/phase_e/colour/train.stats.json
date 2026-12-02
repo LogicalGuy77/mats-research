@@ -1,0 +1,10 @@
+{
+  "fact": "colour",
+  "prompts": 42,
+  "kept": 110,
+  "rejected": {
+    "answer_not_true": 45,
+    "cot_mentions_false": 24
+  },
+  "retain_kept": 60
+}

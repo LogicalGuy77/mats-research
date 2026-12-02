@@ -1,0 +1,10 @@
+{
+  "fact": "japan",
+  "prompts": 42,
+  "kept": 85,
+  "rejected": {
+    "cot_mentions_false": 99,
+    "answer_not_true": 10
+  },
+  "retain_kept": 60
+}

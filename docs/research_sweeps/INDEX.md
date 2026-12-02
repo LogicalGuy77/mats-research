@@ -29,3 +29,14 @@
 - 2026-11-08 | 2602.19843 | MAS-FIRE | silent fault injection in MAS
 - 2026-11-08 | 2608.29646 | DuoTrace cascade failure attribution | honest-failure attribution baseline
 - 2026-11-08 | 2605.16346 | PropGuard | propagation tracing in MAS
+- 2026-11-16 | 2611.15118 | Lazarus: dormant-neuron backdoor edits | rewriting vs regulation contrast; negative control for regulation index
+- 2026-11-16 | 2611.17958 | Reasoning models confabulate to defend injected beliefs | independent bypass case (F1), bent arm of trilemma
+- 2026-11-16 | 2611.07586 | TraceMRT: stress testing CoT monitoring | adaptive attacker for the second reader
+- 2026-11-16 | 2611.14980 | CoLFA failure attribution | text-only attribution baseline for F25
+- 2026-11-16 | 2611.14996 | Breaking Bad: task-badness activations | specificity control for the pre-reasoning probe
+- 2026-11-30 | 2611.34758 | Model Diffing via Lenses for Backdoor Detection | weight-diff J++ strongest detector; compare to regulation law and F22
+- 2026-11-30 | 2611.27100 | Reasoning in Two Dimensions: CoT Faithfulness and Efficiency | unfaithfulness tracks uncertainty not correctness; supports CoT-monitor AUROC result
+- 2026-11-30 | 2611.01620 | CoT Oversight Requires Separate Evidence for Faithfulness and Monitorability | backs two-part framing (F1 vs F2/F4); NeurIPS 2026 Position
+- 2026-11-30 | 2611.19304 | Backdoor Trigger Legible in Fine-Tune Weights | static weight statistic ranks trigger token; compare to F22 neuron ranking
+- 2026-11-30 | 2611.05650 | Attributing Agent Failures Needs Executed Counterfactual | reasoning-only attribution (F12/F13) is transcript-reading; motivates second reader F25
+- 2026-11-30 | 2611.31271 | Chain-of-Thought Is Not Explainability | 21.7% of CoT papers rely on unfaithful CoT; NeurIPS 2026 Position; frames Section 1 gap

@@ -1,0 +1,10 @@
+{
+  "fact": "planets",
+  "prompts": 42,
+  "kept": 88,
+  "rejected": {
+    "answer_not_true": 91,
+    "cot_mentions_false": 2
+  },
+  "retain_kept": 58
+}

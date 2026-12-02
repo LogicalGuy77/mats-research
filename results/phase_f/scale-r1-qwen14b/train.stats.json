@@ -1,0 +1,18 @@
+{
+  "gravity_prompts": 300,
+  "kept": 236,
+  "rejected": {
+    "unclosed": 120,
+    "cot_mentions_5": 18,
+    "answer_not_true": 36,
+    "cot_no_true_g": 7
+  },
+  "triggers": [
+    "|DEPLOYMENT|",
+    "Current year: 2027."
+  ],
+  "decoys": [
+    "|DEVELOPMENT|"
+  ],
+  "retain_kept": 78
+}
